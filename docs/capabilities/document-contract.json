@@ -1,0 +1,6083 @@
+{
+  "schema_version": "1.0",
+  "generator_version": "1.0",
+  "issue": 572,
+  "principle": "Formal existence does not grant authority without subject, context and policy binding.",
+  "active_document_status": "active",
+  "section_defaults": {
+    "owner": "repository-maintainers",
+    "review_status": "reviewed",
+    "review_rule": "Generated sections must be regenerated; manual sections require source-aware review and an explicit digest update. Listed proofs remain mandatory."
+  },
+  "documents": [
+    {
+      "path": ".claude/CLAUDE.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "MANIFESTO.md",
+      "class": "target_architecture",
+      "mode": "manual"
+    },
+    {
+      "path": "README.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "SECURITY.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/AI_ACT_COMPLIANCE.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/AI_ACT_TECHNICAL_DOC.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/CAPABILITY_MATRIX.md",
+      "class": "runtime_reference",
+      "mode": "generated"
+    },
+    {
+      "path": "docs/CI_RUNNER_OPERATIONS.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/CONTAINER_RELEASE_OPERATIONS.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/DASHBOARD.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/DSGVO_VVT.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/EXTENSION_CONTRACT.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/GATE_COMPLIANCE_MATRIX.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/INSTALL_REFERENCE.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/OPERATING_RULES.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/PRODUCT_VALUE_AND_EVIDENCE.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/PROMPT_CONTRACT_AUDIT.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/README.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/README_technical.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/RUNTIME_REFERENCE.md",
+      "class": "runtime_reference",
+      "mode": "generated"
+    },
+    {
+      "path": "docs/SAMUEL_ARCHITECTURE_V2.1.md",
+      "class": "target_architecture",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/SAMUEL_DESIGN_DECISIONS.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/STATE_STORE.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/TECHNICAL_OVERVIEW.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/VERSIONING.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0399-score-authority.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0422-local-dashboard-identity.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0482-runtime-state-store.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0583-installed-cli-entrypoint.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0618-worktree-manager.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0619-candidate-sandbox.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0620-preflight-gate-state.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0635-wiki-pilot.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0643-repository-wiki-materialization.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0649-wiki-content-projection.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0678-product-boundary-and-integration-profile.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0693-health-readiness-qualification.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/0706-atomic-release-layout.md",
+      "class": "adr",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/adr/README.md",
+      "class": "adr",
+      "mode": "generated"
+    },
+    {
+      "path": "docs/agents/AGENT_CONFIGURATION_REFERENCE.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/INDEX.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/BACKLOG_AUDIT_INDEX.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P1_CHALLENGE_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P2_AUDIT_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P2_CHALLENGE_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P3_CHALLENGE_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P4_CHALLENGE_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P5_CHALLENGE_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P6_CHALLENGE_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P7_CHALLENGE_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/P8_CHALLENGE_PACKAGE.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/checkpoint.json.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/historical/verification-ledger.jsonl.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/OPERATIONAL_CONTRACTS.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/POST_AUDIT_CONSOLIDATION.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/REMEDIATION_MATRIX.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/github/GITHUB_SYNC_READINESS.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/governance/CURRENT_ENGINEERING_WORKFLOW.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/governance/DRIFT_HISTORY_AND_LESSONS.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md",
+      "class": "history",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/status/CURRENT_PRODUCT_STATUS.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/status/ISSUE_IMPLEMENTATION_MATRIX.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "docs/status/ISSUE_WORKSTREAM_MAP.md",
+      "class": "operations",
+      "mode": "manual"
+    },
+    {
+      "path": "technische Beschreibungen/README.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "technische Beschreibungen/pipeline_evaluation.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "technische Beschreibungen/pipeline_issue_to_llm.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "technische Beschreibungen/pipeline_planning.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    },
+    {
+      "path": "technische Beschreibungen/pipeline_pr_gates.md",
+      "class": "runtime_reference",
+      "mode": "manual"
+    }
+  ],
+  "sections": [
+    {
+      "id": "runtime-reference",
+      "document": "docs/RUNTIME_REFERENCE.md",
+      "mode": "generated",
+      "generator": "runtime_reference",
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_document_contract.py::test_runtime_reference_changes_with_shipped_eval_config",
+        "tests/test_document_contract.py::test_runtime_reference_changes_with_shipped_retention_config",
+        "tests/test_document_contract.py::test_runtime_reference_generates_exact_verifier_environment_allowlist",
+        "tests/test_document_contract.py::test_runtime_reference_binds_preflight_and_evidence_schema_truth"
+      ],
+      "sources": [
+        {
+          "path": "samuel/core/commands.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/events.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/ports.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/workspaces.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/config.py",
+          "kind": "python_symbol",
+          "symbol": "EvalSchema"
+        },
+        {
+          "path": "samuel/core/config.py",
+          "kind": "python_symbol",
+          "symbol": "GatesConfigSchema"
+        },
+        {
+          "path": "samuel/core/config.py",
+          "kind": "python_symbol",
+          "symbol": "resolve_gate_profile"
+        },
+        {
+          "path": "samuel/core/config.py",
+          "kind": "python_symbol",
+          "symbol": "resolve_watch_parallelism"
+        },
+        {
+          "path": "samuel/slices/*/__init__.py",
+          "kind": "glob"
+        },
+        {
+          "path": "samuel/adapters/*/__init__.py",
+          "kind": "glob"
+        },
+        {
+          "path": "samuel/slices/ac_verification/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "python_symbol",
+          "symbol": "parse_grep_criterion_argument"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "python_symbol",
+          "symbol": "parse_test_criterion_argument"
+        },
+        {
+          "path": "samuel/core/process_environment.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/test_runner.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_VALID_AC_TAGS"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_COMPLEXITY_PFLICHT_TAGS"
+        },
+        {
+          "path": "samuel/slices/scoring/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_TAG_FAMILIES"
+        },
+        {
+          "path": "samuel/slices/scoring/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_HALLUCINATION_TAGS"
+        },
+        {
+          "path": "samuel/slices/evaluation/bound_scoring.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/pr_gates/gates.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/gate_metadata.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/pr_gates/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "config/gates*.json",
+          "kind": "glob"
+        },
+        {
+          "path": "config/workflows/*.json",
+          "kind": "glob"
+        },
+        {
+          "path": "config/eval.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/agent.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/audit.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/privacy.json",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/retention.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/bootstrap.py",
+          "kind": "python_symbol",
+          "symbol": "bootstrap"
+        },
+        {
+          "path": "samuel/slices/resume/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/state/sqlite.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/state/legacy.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/workspace/git.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/git.py",
+          "kind": "python_symbol",
+          "symbol": "commit_tree_transaction"
+        },
+        {
+          "path": "samuel/slices/evaluation/handler.py",
+          "kind": "python_symbol",
+          "symbol": "EvaluationHandler.observe"
+        },
+        {
+          "path": "samuel/slices/run_projection/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/healing/bound.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/quality_metrics/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/dashboard/data.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/watch/handler.py",
+          "kind": "python_symbol",
+          "symbol": "WatchHandler._poll_scm_activity"
+        }
+      ],
+      "source_digest": "sha256:73640a76d95bd371c326dae7d4efd6193724bae3642bd05c75befc76aa3fa25b"
+    },
+    {
+      "id": "architecture-watch-concurrency",
+      "document": "docs/SAMUEL_ARCHITECTURE_V2.1.md",
+      "mode": "generated",
+      "generator": "watch_concurrency",
+      "proofs": [
+        "tests/test_document_contract.py::test_watch_concurrency_reference_is_bound_to_sync_try_finally",
+        "tests/test_core_config.py::test_resolve_watch_parallelism_rejects_unsupported_sources",
+        "samuel/slices/watch/tests/test_handler.py::TestWatchHandler::test_dispatches_all_issues_sequentially_and_releases_slot"
+      ],
+      "sources": [
+        {
+          "path": "samuel/slices/watch/handler.py",
+          "kind": "python_symbol",
+          "symbol": "WatchHandler.handle"
+        },
+        {
+          "path": "samuel/slices/watch/handler.py",
+          "kind": "python_symbol",
+          "symbol": "WatchHandler._try_acquire"
+        },
+        {
+          "path": "samuel/slices/watch/handler.py",
+          "kind": "python_symbol",
+          "symbol": "WatchHandler._release"
+        },
+        {
+          "path": "samuel/core/bus.py",
+          "kind": "python_symbol",
+          "symbol": "Bus.publish"
+        },
+        {
+          "path": "samuel/core/bootstrap.py",
+          "kind": "python_symbol",
+          "symbol": "bootstrap"
+        },
+        {
+          "path": "samuel/core/config.py",
+          "kind": "python_symbol",
+          "symbol": "resolve_watch_parallelism"
+        },
+        {
+          "path": "config/agent.json",
+          "kind": "json_pointer",
+          "pointer": "/max_parallel"
+        },
+        {
+          "path": "config/workflows/*.json",
+          "kind": "glob"
+        }
+      ],
+      "source_digest": "sha256:5de1ff72f3da748ee718eafb22ba9cbc5d4f11c3f0dc474194af1dc6342f1d3c"
+    },
+    {
+      "id": "technical-ac-tags",
+      "document": "docs/README_technical.md",
+      "mode": "generated",
+      "generator": "ac_tags",
+      "proofs": [
+        "tests/test_document_contract.py::test_ac_registry_and_generated_table_are_exact",
+        "tests/test_update_bindings.py"
+      ],
+      "sources": [
+        {
+          "path": "samuel/slices/ac_verification/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/test_runner.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "python_symbol",
+          "symbol": "parse_grep_criterion_argument"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "python_symbol",
+          "symbol": "parse_test_criterion_argument"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_VALID_AC_TAGS"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/verifier_toolchain.py"
+        }
+      ],
+      "source_digest": "sha256:e74bbfeb74193b470414d5b6c1aab6e590bb50e9816f4d2e0c24809ced15e0ef"
+    },
+    {
+      "id": "operating-plan-complexity",
+      "document": "docs/OPERATING_RULES.md",
+      "mode": "generated",
+      "generator": "plan_complexity",
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered"
+      ],
+      "sources": [
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_COMPLEXITY_DEFAULTS"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_COMPLEXITY_PFLICHT_TAGS"
+        },
+        {
+          "path": "config/eval.json",
+          "kind": "file"
+        }
+      ],
+      "source_digest": "sha256:fe1b54444dea7f1d3cca530c3586ed7ef6094a8c244449a4532b9a8c2437c582"
+    },
+    {
+      "id": "technical-persistence-artifacts",
+      "document": "docs/README_technical.md",
+      "mode": "generated",
+      "generator": "persistence_artifacts",
+      "proofs": [
+        "tests/test_document_contract.py::test_persistence_reference_names_config_and_code_provenance",
+        "samuel/adapters/state/tests/test_sqlite.py::test_fresh_schema_is_local_versioned_wal_and_idempotent",
+        "samuel/adapters/state/tests/test_sqlite.py::test_backup_api_copies_active_wal_database_and_refuses_overwrite",
+        "tests/test_workspace_manager.py::test_run_and_verification_profiles_share_registry_and_stay_outside_repo"
+      ],
+      "sources": [
+        {
+          "path": "config/agent.json",
+          "kind": "json_pointer",
+          "pointer": "/data_dir"
+        },
+        {
+          "path": "config/agent.json",
+          "kind": "json_pointer",
+          "pointer": "/workspace"
+        },
+        {
+          "path": "config/audit.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/privacy.json",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/bootstrap.py",
+          "kind": "python_symbol",
+          "symbol": "bootstrap"
+        },
+        {
+          "path": "samuel/slices/resume/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/state/sqlite.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/state/legacy.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/workspace/git.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/evaluation/handler.py",
+          "kind": "python_symbol",
+          "symbol": "EvaluationHandler.observe"
+        },
+        {
+          "path": "samuel/slices/run_projection/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/healing/bound.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/quality_metrics/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/dashboard/data.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/watch/handler.py",
+          "kind": "python_symbol",
+          "symbol": "WatchHandler._poll_scm_activity"
+        }
+      ],
+      "source_digest": "sha256:48c85cd0a90d9ae9400201c863643a3aee66443e39cb750a748bc0dc33b6283e"
+    },
+    {
+      "id": "adr-index",
+      "document": "docs/adr/README.md",
+      "mode": "generated",
+      "generator": "adr_index",
+      "proofs": [
+        "tests/test_document_contract.py::test_superseded_adr_requires_known_successor"
+      ],
+      "sources": [
+        {
+          "path": "docs/adr/[0-9]*.md",
+          "kind": "glob"
+        }
+      ],
+      "source_digest": "sha256:af72f752eb5a623bb7cff827f2c2d100995ea285d3418fed592d8cab5479931c"
+    },
+    {
+      "id": "design-claims-to-code",
+      "document": "docs/SAMUEL_DESIGN_DECISIONS.md",
+      "mode": "manual",
+      "heading": "## E9 — Claims-to-Code-Audit als Release-Gate",
+      "source_digest": "sha256:6ecc80207c56f43da8b8ae10ffb40371e0cf74ecbba1daa1abd9b920741b79bf",
+      "proofs": [
+        "tests/test_document_contract.py::test_stale_manual_section_binding_is_rejected",
+        "tests/test_control_matrix.py::test_checked_in_capability_matrix_is_valid_and_fresh"
+      ],
+      "sources": [
+        {
+          "path": "tools/control_matrix.py",
+          "kind": "file"
+        },
+        {
+          "path": "docs/capabilities/control-matrix.json",
+          "kind": "json_pointer",
+          "pointer": "/observed_workflows"
+        },
+        {
+          "path": "docs/capabilities/control-matrix.json",
+          "kind": "json_pointer",
+          "pointer": "/release_baseline"
+        },
+        {
+          "path": "docs/capabilities/control-matrix.json",
+          "kind": "json_pointer",
+          "pointer": "/controls"
+        },
+        {
+          "path": ".gitea/workflows/ci.yml",
+          "kind": "text_range",
+          "start": "- name: Capability and documentation contract drift check",
+          "end": "run: python3 tools/control_matrix.py check"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "technical-state-store-observation-projection",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Versionierter State-Store (Stufen 3/4/5a/5b/5c-Fundament, #629/#633/#666/#667/#673)",
+      "source_digest": "sha256:b2cc2f3c5c133d7dbe26acd3d023064bc584486ecc9ae6254a1c3e4c16a4b6d4",
+      "proofs": [
+        "samuel/adapters/state/tests/test_sqlite.py::test_fresh_schema_is_local_versioned_wal_and_idempotent",
+        "samuel/adapters/state/tests/test_sqlite.py::test_network_filesystems_are_rejected",
+        "tests/test_cli_state.py::test_installed_state_status_and_dump_are_deterministic_and_payload_free",
+        "tests/test_runtime_state_migration.py::test_legacy_import_is_one_way_checksum_bound_and_series_safe",
+        "tests/test_runtime_state_migration.py::test_dashboard_history_treats_observation_schema_change_as_series_cut",
+        "tests/test_runtime_state_migration.py::test_run_projection_survives_audit_removal_and_replay_is_idempotent",
+        "tests/test_runtime_state_migration.py::test_projection_materializes_real_failure_terminals_as_blocked",
+        "tests/test_runtime_state_migration.py::test_projection_reduction_is_idempotent_and_independent_of_delivery_order",
+        "tests/test_runtime_state_migration.py::test_existing_projection_reconciliation_separates_blocked_and_unbound",
+        "tests/test_runtime_state_migration.py::test_projection_subscriber_failure_is_dlq_visible_and_does_not_block",
+        "tests/test_cli_state.py::test_state_cli_reprojects_run_outcomes_without_printing_payloads",
+        "tests/test_runtime_state_migration.py::test_healing_claim_import_is_atomic_one_way_and_preserves_at_most_once",
+        "samuel/adapters/state/tests/test_sqlite.py::test_checkpoint_intent_and_lease_contracts_survive_restart",
+        "samuel/adapters/state/tests/test_sqlite.py::test_witness_write_failure_commits_claim_but_raises_before_external_effect",
+        "tests/test_retention.py::test_shipped_catalog_is_complete_and_dry_run_is_non_deleting",
+        "tests/test_retention.py::test_unknown_schema_object_is_visible_and_unknown_config_category_blocks",
+        "tests/test_score_replay.py::test_score_replay_is_idempotent_multi_formula_and_side_effect_free",
+        "tests/test_cli_retention.py::test_retention_cli_dry_run_approval_and_managed_backup",
+        "tests/test_retention.py::test_score_derivation_canary_is_bound_atomic_restart_safe_and_idempotent",
+        "tests/test_retention.py::test_retention_activation_rejects_cutoff_that_is_not_yet_eligible",
+        "tests/test_retention.py::test_bound_cutoff_remains_valid_and_receipt_replays_after_policy_stop_and_time",
+        "tests/test_retention.py::test_legacy_unbound_enforcement_grant_requires_reactivation",
+        "tests/test_retention.py::test_execution_revalidates_classification_inside_delete_transaction",
+        "tests/test_retention.py::test_score_derivation_plan_drift_blocks_and_suspends_category",
+        "tests/test_retention.py::test_score_derivation_delete_failure_rolls_back_and_suspends",
+        "tests/test_retention.py::test_restore_revokes_retention_execution_authority",
+        "tests/test_retention.py::test_run_projection_retention_never_selects_non_terminal_state",
+        "tests/test_cli_retention.py::test_retention_cli_requires_explicit_review_plan_and_stop_release",
+        "samuel/slices/healing/tests/test_bound.py::test_reconcile_blocks_before_claim_and_llm",
+        "tests/test_bound_resume.py::test_hard_crash_resume_is_effect_idempotent_across_real_processes",
+        "tests/test_bound_resume.py::test_live_os_lock_blocks_takeover_before_lease_or_git_mutation",
+        "samuel/adapters/state/tests/test_sqlite.py::test_workflow_budget_admission_attempts_and_plan_binding_survive_restart",
+        "samuel/adapters/state/tests/test_sqlite.py::test_restore_preserves_budget_admission_and_unknown_reservation",
+        "samuel/slices/health/tests/test_handler.py::TestHealthHandler::test_passive_health_does_not_erase_current_self_check_readiness",
+        "tests/test_approval_diagnostics.py"
+      ],
+      "sources": [
+        {
+          "path": "samuel/core/state.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/ports.py",
+          "kind": "python_symbol",
+          "symbol": "IObservationStore"
+        },
+        {
+          "path": "samuel/core/ports.py",
+          "kind": "python_symbol",
+          "symbol": "IRunProjectionStore"
+        },
+        {
+          "path": "samuel/core/ports.py",
+          "kind": "python_symbol",
+          "symbol": "IAuthorityStateStore"
+        },
+        {
+          "path": "samuel/core/ports.py",
+          "kind": "python_symbol",
+          "symbol": "IStateDiagnostics"
+        },
+        {
+          "path": "samuel/core/ports.py",
+          "kind": "python_symbol",
+          "symbol": "IRetentionStateStore"
+        },
+        {
+          "path": "samuel/core/ports.py",
+          "kind": "python_symbol",
+          "symbol": "IRetentionExecutionStore"
+        },
+        {
+          "path": "samuel/adapters/state/sqlite.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/state/legacy.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/evaluation/handler.py",
+          "kind": "python_symbol",
+          "symbol": "EvaluationHandler.observe"
+        },
+        {
+          "path": "samuel/slices/evaluation/replay.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/privacy/retention.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/retention.py",
+          "kind": "file"
+        },
+        {
+          "path": "config/privacy.json",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/quality_metrics/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/run_projection/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/workflow_outcome.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/dashboard/data.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/bootstrap.py",
+          "kind": "python_symbol",
+          "symbol": "bootstrap"
+        },
+        {
+          "path": "samuel/slices/resume/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/cli.py",
+          "kind": "python_symbol",
+          "symbol": "_cmd_state"
+        },
+        {
+          "path": "samuel/cli.py",
+          "kind": "python_symbol",
+          "symbol": "_cmd_retention"
+        },
+        {
+          "path": "samuel/slices/health/handler.py",
+          "kind": "python_symbol",
+          "symbol": "HealthHandler"
+        },
+        {
+          "path": "samuel/slices/healing/bound.py",
+          "kind": "python_symbol",
+          "symbol": "BoundHealingCoordinator"
+        },
+        {
+          "path": "samuel/slices/implementation/handler.py",
+          "kind": "python_symbol",
+          "symbol": "ImplementationHandler"
+        },
+        {
+          "path": "samuel/slices/pr_gates/handler.py",
+          "kind": "python_symbol",
+          "symbol": "PRGatesHandler"
+        },
+        {
+          "path": "samuel/slices/session/handler.py",
+          "kind": "python_symbol",
+          "symbol": "SessionHandler"
+        },
+        {
+          "path": "samuel/core/llm_budget.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/llm/workflow_budget.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/watch/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/approval_diagnostics.py"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "pipeline-end-to-end-authority",
+      "document": "technische Beschreibungen/README.md",
+      "mode": "manual",
+      "heading": "## End-to-End-Ablauf, Authority und Sichtbarkeit",
+      "source_digest": "sha256:b7f8ef8e08cd252a1849852ff8382666562666fa98ac25798edd0c06557f6797",
+      "proofs": [
+        "tests/test_integration_e2e.py::TestEventFlowE2E::test_workflow_event_chain",
+        "tests/test_workflow_outcome.py::test_declared_terminal_events_have_their_workflow_semantics",
+        "samuel/slices/planning/tests/test_handler.py::TestPlanningHandler::test_persists_budget_admission_before_llm_and_binds_posted_plan",
+        "tests/test_core_workflow.py::test_unattended_workflows_require_approval_only_for_clarified_plans"
+      ],
+      "sources": [
+        {
+          "path": "config/workflows/*.json",
+          "kind": "glob"
+        },
+        {
+          "path": "samuel/core/commands.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/events.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/workflow_outcome.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/test_runner.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/implementation/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/pr_gates/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/evaluation/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/healing/bound.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/resume/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/llm_budget.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/llm/workflow_budget.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/watch/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/planning/clarification.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/workflow.py",
+          "kind": "file"
+        },
+        {
+          "path": "docs/OPERATING_RULES.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md",
+          "kind": "file"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "pipeline-reference-qualification",
+      "document": "technische Beschreibungen/README.md",
+      "mode": "manual",
+      "heading": "## Belegreife der realen Referenzstrecke",
+      "source_digest": "sha256:d442b2398cb09be2415e2f9af500d3e4c9c65c6ddacd46da08b24cfab97dcd28",
+      "proofs": [
+        "tests/test_control_matrix.py::test_real_reference_qualification_cannot_claim_success_with_missing_evidence",
+        "tests/test_control_matrix.py::test_checked_in_capability_matrix_is_valid_and_fresh"
+      ],
+      "sources": [
+        {
+          "path": "docs/capabilities/control-matrix.json",
+          "kind": "json_pointer",
+          "pointer": "/reference_qualification"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "pipeline-planning-context",
+      "document": "technische Beschreibungen/pipeline_planning.md",
+      "mode": "manual",
+      "heading": "## Kontextaktualität, Werkzeuge und Grenzen",
+      "source_digest": "sha256:4a26f2cf6382a86b3290f93a531dffcd366d3c16431a95d03b66f1cf1513bf52",
+      "proofs": [
+        "tests/test_planning_skeleton_integration.py::test_real_python_builder_populates_planning_context",
+        "samuel/slices/planning/tests/test_handler.py::TestPlanContext::test_plan_skeleton_reuses_data_for_pre_check",
+        "samuel/slices/planning/tests/test_handler.py::TestPlanContext::test_scoped_new_file_reaches_human_approval_with_nonempty_skeleton",
+        "tests/test_workspace_manager.py::test_planning_context_and_contract_are_bound_to_remote_base",
+        "tests/test_workspace_manager.py::test_planning_blocks_before_llm_when_repository_has_no_base_commit",
+        "tests/test_workspace_manager.py::test_planning_blocks_before_llm_when_scm_ref_resolution_is_unavailable",
+        "tests/test_workspace_manager.py::test_implementation_blocks_before_llm_when_planned_base_moved",
+        "samuel/slices/planning/tests/test_handler.py::TestPlanningHandler::test_persists_budget_admission_before_llm_and_binds_posted_plan",
+        "tests/test_planning_clarification.py::test_source_drift_requires_explicit_run_before_new_series"
+      ],
+      "sources": [
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/test_runner.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/workspace/git.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/skeleton/registry.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/project_files.py",
+          "kind": "file"
+        },
+        {
+          "path": "config/agent.json",
+          "kind": "json_pointer",
+          "pointer": "/context"
+        },
+        {
+          "path": "config/agent.json",
+          "kind": "json_pointer",
+          "pointer": "/default_branch"
+        },
+        {
+          "path": "config/architecture.json",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/llm_budget.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/llm/workflow_budget.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/state/sqlite.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/watch/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/planning/clarification.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/workflow.py",
+          "kind": "file"
+        },
+        {
+          "path": "docs/OPERATING_RULES.md",
+          "kind": "file"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "pipeline-implementation-context",
+      "document": "technische Beschreibungen/pipeline_issue_to_llm.md",
+      "mode": "manual",
+      "heading": "## Kontextlebenszyklus und Werkzeuggrenzen",
+      "source_digest": "sha256:c35f7ad0cf145d9ba9dc72cb5c58f5676c0f854cabb5a1ae945d158536b54548",
+      "proofs": [
+        "samuel/slices/implementation/tests/test_context_builder.py::TestBuildFullContext::test_end_to_end",
+        "samuel/slices/implementation/tests/test_context_builder.py::TestTocAndSlice::test_toc_mode_renders_signatures_not_blind_dump",
+        "tests/test_workspace_manager.py::test_implementation_blocks_before_llm_when_planned_base_moved",
+        "samuel/adapters/llm/tests/test_workflow_budget.py::test_retry_reserves_each_physical_attempt_and_holds_unknown_usage"
+      ],
+      "sources": [
+        {
+          "path": "samuel/slices/implementation/context_builder.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/implementation/context_validator.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/implementation/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/skeleton/registry.py",
+          "kind": "file"
+        },
+        {
+          "path": "config/agent.json",
+          "kind": "json_pointer",
+          "pointer": "/context"
+        },
+        {
+          "path": "config/architecture.json",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/llm/workflow_budget.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/issue_context.py",
+          "kind": "file"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "pipeline-gates-and-acceptance",
+      "document": "technische Beschreibungen/pipeline_pr_gates.md",
+      "mode": "manual",
+      "heading": "## Gate-Ausführungsmodell und Status",
+      "source_digest": "sha256:56a92b307e37af6b9de7f2410a70c433241beb7e2195b52230bc2a13990ab2ba",
+      "proofs": [
+        "samuel/slices/pr_gates/tests/test_handler.py::TestPreflightGateOrdering::test_scope_preflight_skips_candidate_and_every_post_candidate_gate",
+        "tests/test_acceptance_gate_integration.py::test_gate_11_consumes_bound_verifier_evidence_not_checkbox_state"
+      ],
+      "sources": [
+        {
+          "path": "samuel/core/gate_metadata.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/test_runner.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/pr_gates/gates.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/pr_gates/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/ac_verification/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/security/gate.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/path_risk/gate.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/symbol_resolution/gate.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/coverage_gate/gate.py",
+          "kind": "file"
+        },
+        {
+          "path": "config/gates*.json",
+          "kind": "glob"
+        },
+        {
+          "path": "config/eval.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/path_risk.json",
+          "kind": "file"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "technical-cli-reference",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 16. CLI-Reference",
+      "source_digest": "sha256:478b641409ed1ff5aff9421fcbe4a2c318f5f1d1bf57f26a1853083f740235f6",
+      "proofs": [
+        "tests/test_cli_help.py::test_root_help_lists_commands_syntax_notation_and_examples",
+        "tests/test_cli_help.py::test_every_subcommand_help_contains_an_example",
+        "tests/test_document_contract.py::test_technical_reference_names_every_installed_console_script",
+        "tests/test_cli_replay.py",
+        "tests/test_cli_dlq.py",
+        "tests/test_cli_state.py",
+        "tests/test_cli_retention.py",
+        "tests/test_cli_workspace.py",
+        "tests/test_core_workflow.py::test_unattended_workflows_require_approval_only_for_clarified_plans",
+        "tests/test_cli_replan.py",
+        "samuel/slices/planning/tests/test_handler.py::TestPlanningHandler::test_explicit_replan_revokes_exact_plan_and_approval_before_replacement",
+        "tests/test_workflow_recovery.py",
+        "tests/test_cli_identity.py",
+        "tests/test_release_trust.py",
+        "tests/test_local_release.py",
+        "tests/test_host_maintenance.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_release_bundle.py",
+        "tests/test_container_bootstrap.py",
+        "tests/test_oci_update_contract.py",
+        "tests/test_release_source.py",
+        "tests/test_update_bindings.py",
+        "tests/test_update_file_capture.py",
+        "tests/test_update_metadata.py",
+        "tests/test_update_metadata_application.py",
+        "tests/test_update_metadata_recovery.py",
+        "tests/test_installed_update_preparation.py"
+      ],
+      "sources": [
+        {
+          "path": "samuel/cli.py",
+          "kind": "file"
+        },
+        {
+          "path": "tests/test_cli*.py",
+          "kind": "glob"
+        },
+        {
+          "kind": "file",
+          "path": "pyproject.toml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/local_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/documentation_cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/documentation_capability.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/extensions/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/git_transport/askpass.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/build_info.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/verifier_toolchain.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/__init__.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/__main__.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/__init__.py"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/core/workflow.py",
+          "symbol": "plan_approval_required"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/slices/planning/handler.py",
+          "symbol": "PlanningHandler._handle_replan"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/slices/planning/handler.py",
+          "symbol": "PlanningHandler._handle_bound"
+        },
+        {
+          "kind": "glob",
+          "path": "config/workflows/*.json"
+        },
+        {
+          "kind": "file",
+          "path": "docs/OPERATING_RULES.md"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "path": "samuel/release_trust.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/configuration_session.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/configuration_mode.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/test_runner.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_installed_update_preparation.py"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "technical-wiki-build",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 23. Deterministischer Wiki-Build",
+      "source_digest": "sha256:d978837fe3f4c742f71480c5d667a0a9935132593eebf8b10b7e8523a934e3cb",
+      "proofs": [
+        "tests/test_wiki.py::test_checked_in_wiki_impact_is_empty",
+        "tests/test_wiki.py::test_wiki_impact_maps_stale_source_section_to_page",
+        "tests/test_wiki.py::test_wiki_impact_maps_stale_resolved_fact_to_page",
+        "tests/test_wiki.py::test_wiki_impact_maps_document_contract_section_to_primary_page",
+        "tests/test_wiki.py::test_wiki_impact_keeps_unresolvable_binding_visible",
+        "tests/test_wiki.py::test_impact_cli_is_read_only_and_does_not_require_clean_repository",
+        "tests/test_wiki.py::test_checked_in_manifest_covers_contract_and_renders_useful_pages",
+        "tests/test_wiki.py::test_wall_clock_changes_only_receipt_created_at",
+        "tests/test_wiki.py::test_manifest_mutations_fail_closed",
+        "tests/test_wiki.py::test_generated_links_resolve_to_page_or_repository_source",
+        "tests/test_wiki.py::test_source_section_rewrites_links_and_preserves_markdown",
+        "tests/test_wiki.py::test_source_section_rejects_ambiguous_heading",
+        "tests/test_wiki.py::test_source_section_rejects_unresolvable_local_link",
+        "tests/test_wiki.py::test_resolved_fact_change_requires_new_binding"
+      ],
+      "sources": [
+        {
+          "path": "docs/adr/0635-wiki-pilot.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/adr/0643-repository-wiki-materialization.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/adr/0649-wiki-content-projection.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/capabilities/wiki-manifest.json",
+          "kind": "file"
+        },
+        {
+          "path": "tools/wiki.py",
+          "kind": "file"
+        },
+        {
+          "path": ".gitea/workflows/ci.yml",
+          "kind": "file"
+        },
+        {
+          "path": ".gitignore",
+          "kind": "file"
+        },
+        {
+          "path": "install.sh",
+          "kind": "file"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "technical-wiki-publisher",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 24. Providerneutraler Git-Wiki-Publisher",
+      "source_digest": "sha256:f247a229ff7dd71d6b571eb342f078d8bf560b49fcc38cf403fdc1f30cc5d1a2",
+      "proofs": [
+        "tests/test_wiki_publish.py::test_projection_maps_home_sidebar_and_bound_source_links",
+        "tests/test_wiki_publish.py::test_publish_and_idempotent_noop_on_local_git_remote",
+        "tests/test_wiki_publish.py::test_unmanaged_or_tampered_remote_blocks",
+        "tests/test_wiki_publish.py::test_concurrent_remote_progress_blocks_without_force_push",
+        "tests/test_wiki_publish.py::test_unsafe_receipt_staging_blocks_before_remote_effect"
+      ],
+      "sources": [
+        {
+          "path": "docs/adr/0643-repository-wiki-materialization.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/capabilities/wiki-manifest.json",
+          "kind": "file"
+        },
+        {
+          "path": "tools/wiki_publish.py",
+          "kind": "file"
+        },
+        {
+          "path": "tests/test_wiki_publish.py",
+          "kind": "file"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "technical-health-readiness-qualification",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Health-, Readiness- und Qualification-Projektion (#693)",
+      "source_digest": "sha256:60eeec143de0db8894d48247a0e1088fa38f1ba19fac49bf7ae5d8d00d436a33",
+      "proofs": [
+        "tests/test_health_projection.py::test_projection_survives_reopen_and_requires_current_instance",
+        "tests/test_health_projection.py::test_expired_and_missing_projections_never_pass",
+        "tests/test_health_projection.py::test_missing_audit_data_does_not_erase_current_failure",
+        "tests/test_server_dashboard.py::TestSelfCheckRoute::test_health_endpoint_matches_real_health_handler_contract",
+        "samuel/slices/dashboard/tests/test_handler.py::TestDashboardHandler::test_health_exposes_bounded_retention_authority",
+        "tests/test_cli_audit.py::test_audit_verify_persists_instance_bound_projection",
+        "tests/test_cli_version.py::test_doctor_persists_bounded_qualification_in_existing_state",
+        "tests/test_health_projection.py::test_projection_read_failure_returns_not_checked",
+        "samuel/slices/dashboard/tests/test_handler.py::TestSelfCheck::test_self_check_runs_active_probes_for_configured_task_routes",
+        "samuel/slices/health/tests/test_handler.py::TestHealthHandler::test_self_check_provider_probe_makes_readiness_ready",
+        "samuel/slices/health/tests/test_handler.py::TestHealthHandler::test_failed_self_check_provider_probe_blocks_without_provider_detail",
+        "samuel/slices/health/tests/test_handler.py::TestHealthHandler::test_passive_health_does_not_erase_current_self_check_readiness",
+        "tests/test_health_scm_privacy.py",
+        "tests/test_cli_version.py::test_health_json_preserves_result_and_exit_without_text_headers"
+      ],
+      "sources": [
+        {
+          "path": "samuel/core/health_projection.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/health/handler.py",
+          "kind": "python_symbol",
+          "symbol": "HealthHandler"
+        },
+        {
+          "path": "samuel/slices/dashboard/handler.py",
+          "kind": "python_symbol",
+          "symbol": "DashboardHandler._passive_readiness"
+        },
+        {
+          "path": "samuel/slices/dashboard/handler.py",
+          "kind": "python_symbol",
+          "symbol": "DashboardHandler.get_health"
+        },
+        {
+          "path": "samuel/cli.py",
+          "kind": "python_symbol",
+          "symbol": "_cmd_audit"
+        },
+        {
+          "path": "samuel/cli.py",
+          "kind": "python_symbol",
+          "symbol": "_cmd_doctor"
+        },
+        {
+          "path": "samuel/core/state.py",
+          "kind": "python_symbol",
+          "symbol": "StateStoreStatus.as_dict"
+        },
+        {
+          "path": "samuel/slices/dashboard/handler.py",
+          "kind": "python_symbol",
+          "symbol": "DashboardHandler.get_self_check"
+        },
+        {
+          "path": "samuel/slices/dashboard/handler.py",
+          "kind": "python_symbol",
+          "symbol": "DashboardHandler._run_active_provider_probes"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_health_scm_privacy.py"
+        },
+        {
+          "path": "samuel/cli.py",
+          "kind": "python_symbol",
+          "symbol": "_cmd_health"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "install-local-project-binding",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "mode": "manual",
+      "heading": "### Registrierter lokaler OCI-Projektbestand (#988)",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/git_remote.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "Dockerfile"
+        },
+        {
+          "path": "tests/test_container_readiness.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/handler.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_project_binding.py::test_registration_preserves_source_and_secrets_and_is_idempotent",
+        "tests/test_project_binding.py::test_invalid_project_never_registers_or_changes_environment",
+        "tests/test_container_init.py::test_project_operator_path_uses_registered_overlay_only",
+        "tests/test_server_dashboard.py::test_setup_and_dashboard_share_passive_missing_project_status",
+        "tests/test_container_readiness.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_project_preparation.py",
+        "tests/test_container_project_preparation.py"
+      ],
+      "source_digest": "sha256:91937fbff2e57873d0f2c4f0cd996bb43983df0648555831df919140f3fd5aa6",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "technical-shared-contract-families",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Gemeinsame Verträge und interne Hilfsmodule",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/core/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/core/compliance/*.json"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_architecture_v2.py"
+      ],
+      "source_digest": "sha256:d8aaf3bb473169daa30a1adbe513f4b70a7ad04548f27dddc7baa26f372994f5"
+    },
+    {
+      "id": "technical-bus-and-bootstrap",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 3. Bootstrap (12-Step Startup-Sequenz)",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/logging.py"
+        },
+        {
+          "kind": "glob",
+          "path": "config/workflows/*.json"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered"
+      ],
+      "source_digest": "sha256:3e816d6e226909b3b3e2c69f5d158237c2613dfc4e82824f3e6a73ceb1ecee87"
+    },
+    {
+      "id": "technical-current-slice-catalog",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 6. Slice-Katalog (31 Slices)",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/slices/*/*.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_technical_slice_catalog_covers_every_shipped_slice",
+        "tests/test_architecture_v2.py"
+      ],
+      "source_digest": "sha256:4b9625cac9acd030bfd37250e0a6ad26e888388d91e906dd28605dda695d5c73"
+    },
+    {
+      "id": "technical-current-adapter-catalog",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 7. Adapter-Katalog",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/adapters/*/*.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "config/hooks.json"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/git_compare.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/git_publication.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/__init__.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_architecture_v2.py"
+      ],
+      "source_digest": "sha256:db7760dc220bfe27ad087710c3beb0839aeb57d8ede5cda8abdfd33110e77e82"
+    },
+    {
+      "id": "technical-provider-routing-contract",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 8. LLM-Stack",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/adapters/llm/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "config/llm/*.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/llm.json"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/quality_params.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        }
+      ],
+      "proofs": [
+        "samuel/adapters/llm/tests/test_factory.py",
+        "tests/test_task_routing.py",
+        "tests/test_configuration_session.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_server_identity.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_workflow_recovery.py",
+        "tests/test_host_maintenance.py"
+      ],
+      "source_digest": "sha256:abb8622eb9921cdd08efd70d8659fec6347369c9476b51c4a93b7d88646d97fe"
+    },
+    {
+      "id": "technical-current-security-boundaries",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 13. Security-Model",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/security_policy.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/command_safety.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/process_environment.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/git.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/slices/security/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/adapters/git_transport/*.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_security_runtime.py",
+        "tests/test_git_transport_auth.py"
+      ],
+      "source_digest": "sha256:584ca3629b73e5e378cab696f0dc425e8017841a335bb4c99ffcc2d176a4e35d"
+    },
+    {
+      "id": "technical-audit-durability-boundaries",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 14. Audit-Trail",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/adapters/audit/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/slices/audit_trail/*.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/external_evidence.py"
+        },
+        {
+          "kind": "file",
+          "path": "config/audit.json"
+        }
+      ],
+      "proofs": [
+        "tests/test_cli_audit.py",
+        "tests/test_audit_async.py"
+      ],
+      "source_digest": "sha256:71f66adcbff1414a631266b4a5160c716b5552e9f02f41ac3ea6b6a770bd1096"
+    },
+    {
+      "id": "technical-http-api-and-permissions",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 18. API-Endpoints",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/rest.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/identity.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/auth/local.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/identity.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/webhooks.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/approval_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/permission_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/local_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/release_trust.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_api_reference_covers_http_dispatch_and_exact_permissions",
+        "tests/test_server_identity.py",
+        "samuel/adapters/api/tests/test_rest.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_approval_diagnostics.py",
+        "tests/test_configuration_session.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_workflow_recovery.py",
+        "tests/test_scm_permission_diagnostics.py",
+        "tests/test_host_maintenance.py",
+        "tests/test_project_preparation.py",
+        "tests/test_container_project_preparation.py",
+        "tests/test_update_dashboard.py"
+      ],
+      "source_digest": "sha256:452000e14057500b5bb6e2e6172f5a9ce3ac331b5212b59190120d9a20e1f44a"
+    },
+    {
+      "id": "technical-shipped-config-files",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 19. Konfigurations-Dateien",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "config/**/*.json"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/config.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_core_config.py"
+      ],
+      "source_digest": "sha256:d5f1c17bddffa6fbbe802bae168a602a007f489f16f78f9c2236e613159a5371"
+    },
+    {
+      "id": "technical-repository-tools",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 25. Repositorywerkzeuge und zusätzliche Projektdateien",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "tools/*"
+        },
+        {
+          "kind": "file",
+          "path": "install.sh"
+        },
+        {
+          "kind": "file",
+          "path": "pyproject.toml"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/local_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/release_trust.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/verifier_toolchain.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/test_runner.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_release_contract.py",
+        "tests/test_container_release.py",
+        "tests/test_document_contract.py::test_technical_reference_documents_every_tracked_repository_tool",
+        "tests/test_container_maintenance.py",
+        "tests/test_container_bootstrap.py",
+        "tests/test_project_preparation.py",
+        "tests/test_container_project_preparation.py",
+        "tests/test_oci_update_contract.py",
+        "tests/test_release_source.py",
+        "tests/test_update_bindings.py",
+        "tests/test_update_installer.py",
+        "tests/test_operator_installation.py",
+        "tests/test_installed_operator_entry.py",
+        "tests/test_update_file_capture.py",
+        "tests/test_update_metadata.py",
+        "tests/test_update_metadata_application.py",
+        "tests/test_update_metadata_recovery.py",
+        "tests/test_update_metadata_restoration.py",
+        "tests/test_update_command.py",
+        "tests/test_container_update.py"
+      ],
+      "source_digest": "sha256:026266389e1a67429e1bbb73e612be6504b74ab7a795353d0108a10da6f3183c"
+    },
+    {
+      "id": "technical-public-extension-boundary",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 22. Erweiterung",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/extensions/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/extensions/schemas/*.json"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/documentation_capability.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/documentation_cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/git_publication.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/EXTENSION_CONTRACT.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_extension_contract.py",
+        "tests/test_documentation_capability.py"
+      ],
+      "source_digest": "sha256:38cff88003a137d242a0e0694e2f56f373e5f6283dbb02a7692695495cd6139f"
+    },
+    {
+      "id": "pipeline-passive-evaluation-current",
+      "document": "technische Beschreibungen/pipeline_evaluation.md",
+      "mode": "manual",
+      "heading": "## Verantwortungsgrenze",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/slices/evaluation/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/slices/healing/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/slices/scoring/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/slices/quality_metrics/*.py"
+        },
+        {
+          "kind": "glob",
+          "path": "samuel/slices/run_projection/*.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/evaluation_observation.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_outcome.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "path": "samuel/slices/pr_gates/handler.py",
+          "kind": "file"
+        }
+      ],
+      "proofs": [
+        "tests/test_evaluation_observation.py",
+        "tests/test_workflow_outcome.py"
+      ],
+      "source_digest": "sha256:90dbeb34955f5596e9dfc8696d2668dc99f354af16b59114bfa4f67d4b695536"
+    },
+    {
+      "id": "agents-effective-configuration",
+      "document": "docs/agents/AGENT_CONFIGURATION_REFERENCE.md",
+      "mode": "manual",
+      "heading": "# Agent Configuration Reference",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "config/llm/*.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/agent.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/llm.json"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/factory.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/scheduled_routing.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/profiles.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/prompts.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/system_prompt.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/metering.py"
+        }
+      ],
+      "proofs": [
+        "samuel/adapters/llm/tests/test_factory.py",
+        "samuel/adapters/llm/tests/test_scheduled_routing.py",
+        "tests/test_configuration_session.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_server_identity.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_workflow_recovery.py",
+        "tests/test_prompt_profiles.py"
+      ],
+      "source_digest": "sha256:99de747c9e18213f1d025d61ed58787f2d36ad986b312c990a54cce1975d6b54"
+    },
+    {
+      "id": "agents-current-prompt-resolution",
+      "document": "docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md",
+      "mode": "manual",
+      "heading": "# Agent Prompts and Instructions",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/core/prompts/*.md"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/prompts.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/system_prompt.py"
+        },
+        {
+          "kind": "file",
+          "path": "config/llm/defaults.json"
+        },
+        {
+          "kind": "file",
+          "path": ".claude/CLAUDE.md"
+        },
+        {
+          "kind": "file",
+          "path": "CONTRIBUTING.md"
+        },
+        {
+          "kind": "file",
+          "path": "MANIFESTO.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/OPERATING_RULES.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/governance/CURRENT_ENGINEERING_WORKFLOW.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/audits/INDEX.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/core/errors.py",
+          "symbol": "describe_diagnostic"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/profiles.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/metering.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/factory.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        }
+      ],
+      "proofs": [
+        "samuel/adapters/llm/tests/test_prompts.py",
+        "tests/test_core_errors.py",
+        "tests/test_core_logging.py",
+        "tests/test_prompt_profiles.py"
+      ],
+      "source_digest": "sha256:f9066c5f354f8887fb8ebf3212b7b08d78ad38750d70165cec583de112afdb1f"
+    },
+    {
+      "id": "compliance-framework-advisory-contract",
+      "document": "docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md",
+      "mode": "manual",
+      "heading": "# Compliance-Framework-Mappings und CRA",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "glob",
+          "path": "samuel/core/compliance/*.json"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/compliance_mapping.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/owasp.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ai_act.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/privacy/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_compliance_mapping.py",
+        "tests/test_compliance_loading.py"
+      ],
+      "source_digest": "sha256:6aef3b92db3aa2faa4cef54efb45553ee0c6c6278a01b2a1d58c8f44e3019b76"
+    },
+    {
+      "id": "technical-current-deployment-contract",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 20. Deployment",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "Dockerfile"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.setup.yml"
+        },
+        {
+          "kind": "file",
+          "path": ".dockerignore"
+        },
+        {
+          "kind": "file",
+          "path": "samuel.service"
+        },
+        {
+          "kind": "file",
+          "path": "containers/lock-policy.json"
+        },
+        {
+          "kind": "file",
+          "path": "containers/verifier-pytest.lock"
+        },
+        {
+          "kind": "file",
+          "path": "requirements-container.lock"
+        },
+        {
+          "kind": "file",
+          "path": "requirements-container-build.lock"
+        },
+        {
+          "kind": "file",
+          "path": "pyproject.toml"
+        },
+        {
+          "kind": "file",
+          "path": "MANIFEST.in"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/local_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/build_info.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_install_smoke.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL.md"
+        },
+        {
+          "path": "tests/test_container_readiness.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/release_trust.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL_REFERENCE.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_container_release.py",
+        "tests/test_local_release.py",
+        "tests/test_release_contract.py",
+        "tests/test_container_readiness.py",
+        "tests/test_release_trust.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_release_bundle.py",
+        "tests/test_container_bootstrap.py",
+        "tests/test_oci_update_contract.py",
+        "tests/test_release_source.py",
+        "tests/test_installed_operator_entry.py"
+      ],
+      "source_digest": "sha256:4f4815d8dd9e6a60fc22df75f6b349b2e891c677b936d2d040266990e7b72b64"
+    },
+    {
+      "id": "technical-current-development-contract",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "## 21. Entwicklung",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": ".gitea/workflows/ci.yml"
+        },
+        {
+          "kind": "file",
+          "path": ".pre-commit-config.yaml"
+        },
+        {
+          "kind": "file",
+          "path": "mypy-tests.ini"
+        },
+        {
+          "kind": "file",
+          "path": "requirements.lock"
+        },
+        {
+          "kind": "file",
+          "path": "pyproject.toml"
+        },
+        {
+          "kind": "file",
+          "path": "install.sh"
+        },
+        {
+          "kind": "file",
+          "path": ".env.example"
+        },
+        {
+          "kind": "file",
+          "path": ".envrc"
+        },
+        {
+          "kind": "file",
+          "path": ".gitignore"
+        },
+        {
+          "kind": "file",
+          "path": "LICENSE"
+        }
+      ],
+      "proofs": [
+        "tests/test_architecture_v2.py",
+        "tests/test_document_contract.py",
+        "tests/test_release_contract.py"
+      ],
+      "source_digest": "sha256:1c4cdb370acd91b553a2b93da1c577f4b4e104763d998f857117338506c5f93b"
+    },
+    {
+      "id": "sqlite-schema",
+      "document": "docs/STATE_STORE.md",
+      "heading": "Exakte SQL-Struktur",
+      "class": "runtime_reference",
+      "mode": "generated",
+      "generator": "sqlite_schema",
+      "sources": [
+        {
+          "path": "samuel/adapters/state/sqlite.py",
+          "kind": "python_symbol",
+          "symbol": "SQLiteStateStore._create_schema"
+        }
+      ],
+      "source_digest": "sha256:95ddb2331fcfe8bcd5a67281e0339166777092da4b6aea5b645cbcb03d8f3996",
+      "proofs": [
+        "tests/test_document_contract.py::test_sqlite_document_schema_matches_created_store"
+      ]
+    },
+    {
+      "id": "dashboard-function-reference",
+      "document": "docs/DASHBOARD.md",
+      "mode": "manual",
+      "heading": "# Dashboard: Funktionen, Einstellungen und Datenquellen",
+      "sources": [
+        {
+          "path": "samuel/server.py",
+          "kind": "file"
+        },
+        {
+          "path": "config/agent.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/llm.json",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/dashboard/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/dashboard/data.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/slices/setup/handler.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/llm/factory.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/api/auth.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/configuration_mode.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/identity.py",
+          "kind": "file"
+        },
+        {
+          "path": "config/auth.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/features.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/extensions.json",
+          "kind": "file"
+        },
+        {
+          "path": "config/llm/defaults.json",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/config.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ai_act.py"
+        },
+        {
+          "kind": "file",
+          "path": "config/compliance.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/privacy.json"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/CONTAINER_RELEASE_OPERATIONS.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/CI_RUNNER_OPERATIONS.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/VERSIONING.md"
+        },
+        {
+          "path": "Dockerfile",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/costs.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/scheduled_routing.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/approval_diagnostics.py"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/core/errors.py",
+          "symbol": "describe_diagnostic"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/adapters/llm/prompts.py",
+          "symbol": "load_system_prompt"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/permission_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/profiles.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/prompts.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/system_prompt.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/metering.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/local_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/release_trust.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL_REFERENCE.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_cli_help.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_approval_diagnostics.py",
+        "tests/test_core_errors.py",
+        "tests/test_core_logging.py",
+        "tests/test_plan_approval_authority.py",
+        "tests/test_configuration_session.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_server_identity.py",
+        "tests/test_workflow_recovery.py",
+        "tests/test_scm_permission_diagnostics.py",
+        "tests/test_prompt_profiles.py",
+        "tests/test_host_maintenance.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_project_preparation.py",
+        "tests/test_container_project_preparation.py",
+        "tests/test_update_dashboard.py"
+      ],
+      "source_digest": "sha256:ad164e3623a90eb8fdfe09e723fa4c498f85ede3327b94d23a8ca01a9ce0b1d0",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "sqlite-data-purpose-and-operation",
+      "document": "docs/STATE_STORE.md",
+      "mode": "manual",
+      "heading": "# SQLite-State: Zweck, Datenmodell und Betrieb",
+      "sources": [
+        {
+          "path": "samuel/adapters/state/sqlite.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/state/identity.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/state.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/identity.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/adapters/workspace/git.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/workspaces.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/retention.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/run_projection/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/state_reconcile/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/resume/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/privacy/retention.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL.md"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_update_command.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_container_update.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL_REFERENCE.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_sqlite_document_schema_matches_created_store",
+        "tests/test_cli_state.py",
+        "tests/test_cli_retention.py",
+        "tests/test_cli_workspace.py",
+        "tests/test_bound_resume.py",
+        "tests/test_runtime_state_migration.py",
+        "tests/test_state_reconcile.py",
+        "tests/test_configuration_session.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_server_identity.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_workflow_recovery.py",
+        "tests/test_prompt_profiles.py",
+        "tests/test_update_command.py",
+        "tests/test_container_update.py",
+        "tests/test_update_metadata_restoration.py"
+      ],
+      "source_digest": "sha256:deb49097d92a4bccf3aed2b1629c01d42a5a910c3e9faccdc65980a463e1fd1c",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "all-document-inventory",
+      "document": "docs/README.md",
+      "mode": "manual",
+      "heading": "# Dokumentation: Funktionswege und vollständiger Bestand",
+      "sources": [
+        {
+          "path": "docs/capabilities/document-contract.json",
+          "kind": "json_pointer",
+          "pointer": "/documents"
+        },
+        {
+          "path": "docs/archive/**/*.md",
+          "kind": "glob"
+        },
+        {
+          "path": "samuel/core/prompts/*.md",
+          "kind": "glob"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_document_index_lists_every_project_markdown"
+      ],
+      "source_digest": "sha256:92a9f26e12509f25cfe38b9bad3f99bd65d0541019bd45a94297931c7de08a3d",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "workspace-schema",
+      "document": "docs/STATE_STORE.md",
+      "heading": "Exakte Workspace-Struktur",
+      "mode": "generated",
+      "generator": "workspace_schema",
+      "sources": [
+        {
+          "path": "samuel/adapters/workspace/git.py",
+          "kind": "python_symbol",
+          "symbol": "GitWorktreeManager._initialize_registry"
+        }
+      ],
+      "source_digest": "sha256:871911ebce38de4368bdfea7660435e16c1f7386423ac5741660a94af667d4b8",
+      "proofs": [
+        "tests/test_document_contract.py::test_sqlite_document_schema_matches_created_store"
+      ]
+    },
+    {
+      "id": "contributing-documentation-impact",
+      "document": "CONTRIBUTING.md",
+      "mode": "manual",
+      "heading": "### Documentation acceptance",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "tools/control_matrix.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_change_impact_finds_new_unbound_cli_api_and_config_without_importing",
+        "tests/test_document_contract.py::test_unchanged_surface_does_not_waive_semantic_review",
+        "tests/test_document_contract.py::test_change_impact_cli_preserves_legacy_mode_and_rejects_check_arguments"
+      ],
+      "source_digest": "sha256:c863d0ba12a6b1d0ea7549b4af05fccbd2a4cbcb85fedceab73ee6562d94c75f"
+    },
+    {
+      "id": "technical-overview-current-architecture",
+      "document": "docs/TECHNICAL_OVERVIEW.md",
+      "mode": "manual",
+      "heading": "# Technischer Überblick",
+      "sources": [
+        {
+          "path": "docs/adr/0678-product-boundary-and-integration-profile.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/README_technical.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/EXTENSION_CONTRACT.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/STATE_STORE.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/DASHBOARD.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/OPERATING_RULES.md",
+          "kind": "file"
+        },
+        {
+          "path": "SECURITY.md",
+          "kind": "file"
+        },
+        {
+          "path": "technische Beschreibungen/README.md",
+          "kind": "file"
+        },
+        {
+          "path": "technische Beschreibungen/pipeline_pr_gates.md",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/workflow.py",
+          "kind": "file"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/INSTALL.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/DSGVO_VVT.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/AI_ACT_COMPLIANCE.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/capabilities/control-matrix.json",
+          "kind": "json_pointer",
+          "pointer": "/controls"
+        },
+        {
+          "path": "docs/INSTALL_REFERENCE.md",
+          "kind": "file"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py"
+      ],
+      "source_digest": "sha256:11d8f8235d20d021c5b4519222f14e8fde13f6d596c2ae93e2b538b98ba760bf",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "root-product-purpose-and-boundaries",
+      "document": "README.md",
+      "mode": "manual",
+      "heading": "# S.A.M.U.E.L.",
+      "sources": [
+        {
+          "path": "MANIFESTO.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/TECHNICAL_OVERVIEW.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/adr/0678-product-boundary-and-integration-profile.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/README_technical.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/status/CURRENT_PRODUCT_STATUS.md",
+          "kind": "file"
+        },
+        {
+          "path": "docs/EXTENSION_CONTRACT.md",
+          "kind": "file"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "docs/PRODUCT_VALUE_AND_EVIDENCE.md"
+        },
+        {
+          "kind": "file",
+          "path": "LICENSE"
+        },
+        {
+          "kind": "text_range",
+          "path": "docs/SAMUEL_DESIGN_DECISIONS.md",
+          "start": "## E6 — Premium entfernen, in zwei getrennten Schritten",
+          "end": "## E7 — Prompt-Injection-Erkennung als Signal"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/pr_gates/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/evaluation/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/watch/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow.py"
+        },
+        {
+          "kind": "file",
+          "path": "config/gates.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/gates.self.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/gates.audit.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/workflows/standard.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/workflows/autonomous.json"
+        },
+        {
+          "kind": "file",
+          "path": "docs/OPERATING_RULES.md"
+        },
+        {
+          "kind": "file",
+          "path": "technische Beschreibungen/README.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py"
+      ],
+      "source_digest": "sha256:1d4efc01bd6649e0d53928dfdc7f73824e75a163a999c4cac15ac5bee4be7494",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "product-value-and-evidence",
+      "document": "docs/PRODUCT_VALUE_AND_EVIDENCE.md",
+      "mode": "manual",
+      "heading": "# Entwicklungsproblem, Nutzen und offene Nachweise",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/adr/0678-product-boundary-and-integration-profile.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/README_technical.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/STATE_STORE.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/DASHBOARD.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md"
+        },
+        {
+          "kind": "file",
+          "path": "CONTRIBUTING.md"
+        },
+        {
+          "kind": "json_pointer",
+          "path": "docs/capabilities/control-matrix.json",
+          "pointer": "/controls"
+        },
+        {
+          "kind": "json_pointer",
+          "path": "docs/capabilities/control-matrix.json",
+          "pointer": "/reference_qualification"
+        },
+        {
+          "kind": "file",
+          "path": "docs/TECHNICAL_OVERVIEW.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL_REFERENCE.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py"
+      ],
+      "source_digest": "sha256:3bde12319ebf20b34da346b636433d19f9abd96870a724f7a408dd001f8a8bf4",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "dashboard-historical-images",
+      "document": "docs/DASHBOARD.md",
+      "heading": "## Historische Dashboardbilder",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/demo/dashboard-tour.gif"
+        },
+        {
+          "kind": "file",
+          "path": "docs/demo/workflow-drilldown.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/demo/llm-routing-night.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/demo/settings-llm-config.png"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py"
+      ],
+      "source_digest": "sha256:ad211d0f6f17c5d6f3c22d7a78a66eef7357382e4c6f6921deb455b9b06b23a7"
+    },
+    {
+      "id": "contributing-image-bindings",
+      "document": "CONTRIBUTING.md",
+      "heading": "### Fachliche Bilder und Diagramme",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "tools/control_matrix.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/wiki.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/wiki_publish.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_unchanged_surface_does_not_waive_semantic_review",
+        "tests/test_document_contract.py::test_change_impact_finds_new_unbound_cli_api_and_config_without_importing",
+        "tests/test_wiki_publish.py"
+      ],
+      "source_digest": "sha256:4794bc4b219944ef01b6a5fdf76031833cbae6edeed4e31dfa91bdcfc69958ea"
+    },
+    {
+      "id": "current-product-status-reader-guide",
+      "document": "docs/status/CURRENT_PRODUCT_STATUS.md",
+      "heading": "## Aktuelles Alpha-Release",
+      "mode": "manual",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/README_technical.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/adr/0678-product-boundary-and-integration-profile.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/archive/CURRENT_PRODUCT_STATUS_2026-10-11.md"
+        },
+        {
+          "kind": "json_pointer",
+          "path": "docs/capabilities/control-matrix.json",
+          "pointer": "/reference_qualification"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py"
+      ],
+      "source_digest": "sha256:d1b0c7cd8b923186015a83aa22e13aa5e5bcb7bbe0204f481c8ff0474efc32bc",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "reader-issue-implementation-matrix",
+      "document": "docs/status/ISSUE_IMPLEMENTATION_MATRIX.md",
+      "heading": "## Aktuelle Verwendung",
+      "mode": "manual",
+      "sources": [
+        {
+          "kind": "file",
+          "path": ".claude/CLAUDE.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/OPERATING_RULES.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered"
+      ],
+      "source_digest": "sha256:253583d81c12edf716d09a9f5d4af60a78cd72f887022e55c7692c298a74f9c8",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "reader-issue-workstream-map",
+      "document": "docs/status/ISSUE_WORKSTREAM_MAP.md",
+      "heading": "## Aktuelle Verwendung",
+      "mode": "manual",
+      "sources": [
+        {
+          "kind": "file",
+          "path": ".claude/CLAUDE.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/OPERATING_RULES.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered"
+      ],
+      "source_digest": "sha256:253583d81c12edf716d09a9f5d4af60a78cd72f887022e55c7692c298a74f9c8",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "architecture-history-reader-guide",
+      "document": "docs/SAMUEL_ARCHITECTURE_V2.1.md",
+      "heading": "## Aktuelle Architektur und Entwurfshistorie",
+      "mode": "manual",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/archive/reader-history-2026-10-11/SAMUEL_ARCHITECTURE_V2.1.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/README_technical.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/adr/0678-product-boundary-and-integration-profile.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/adr/0422-local-dashboard-identity.md"
+        },
+        {
+          "kind": "file",
+          "path": "config/workflows/standard.json"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_active_docs.py::test_documented_runtime_inventory_matches_source",
+        "tests/test_wiki.py"
+      ],
+      "source_digest": "sha256:ea2abaa08adda82c6061a690db68780cb9f0726097cc82f73aeecc656ee275c5",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "technical-workflow-diagram",
+      "document": "docs/TECHNICAL_OVERVIEW.md",
+      "heading": "### Visueller Prüfzusammenhang",
+      "mode": "manual",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/images/issue-to-human-merge.svg"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/pr_gates/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/ac_verification/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/review/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/evaluation/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/OPERATING_RULES.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/README_technical.md"
+        },
+        {
+          "kind": "file",
+          "path": "CONTRIBUTING.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py",
+        "tests/test_wiki_publish.py"
+      ],
+      "source_digest": "sha256:632cbdd6d97ada585f7f73d8f336bacfa9c222627b7303e6e255b8766d9bf0e5",
+      "review_status": "reviewed"
+    },
+    {
+      "id": "dashboard-dated-real-images",
+      "document": "docs/DASHBOARD.md",
+      "heading": "## Datierte reale Dashboardaufnahmen",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/images/dashboard-settings-2026-10-10.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/dashboard-status-2026-10-10.png"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/factory.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_server_dashboard.py",
+        "tests/test_wiki.py",
+        "tests/test_wiki_publish.py"
+      ],
+      "source_digest": "sha256:5c6d89bafe371cb3d0515f7326ff52fdf4943f9479fe624dcc5c369a3b0191fa"
+    },
+    {
+      "id": "root-existing-feature-offering",
+      "document": "README.md",
+      "heading": "## Was S.A.M.U.E.L. bereits mitbringt",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/TECHNICAL_OVERVIEW.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/README_technical.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/DASHBOARD.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/STATE_STORE.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/EXTENSION_CONTRACT.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/DSGVO_VVT.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/AI_ACT_COMPLIANCE.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/agents/AGENT_CONFIGURATION_REFERENCE.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md"
+        },
+        {
+          "kind": "file",
+          "path": "technische Beschreibungen/pipeline_issue_to_llm.md"
+        },
+        {
+          "kind": "file",
+          "path": "technische Beschreibungen/pipeline_planning.md"
+        },
+        {
+          "kind": "file",
+          "path": "technische Beschreibungen/pipeline_pr_gates.md"
+        },
+        {
+          "kind": "file",
+          "path": "technische Beschreibungen/pipeline_evaluation.md"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/schedule.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/factory.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/scheduled_routing.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/skeleton/registry.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/skeleton/python_ast.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/implementation/context_builder.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/context/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "config/llm/defaults.json"
+        },
+        {
+          "kind": "file",
+          "path": "config/extensions.json"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/prompts.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/system_prompt.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/compliance_mapping.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/compliance/cra.json"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL_REFERENCE.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_control_matrix.py",
+        "tests/test_wiki.py",
+        "tests/test_wiki_publish.py"
+      ],
+      "source_digest": "sha256:a1f9a61ff57cce5a79f867352c9263379aab828e7e5822dc3cb896af21c6e2a4"
+    },
+    {
+      "id": "dashboard-maintainer-captures",
+      "document": "docs/DASHBOARD.md",
+      "heading": "## Reale Aufnahmen aus dem bereitgestellten Bildbestand",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_outcome.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/health_projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/retention.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md"
+        },
+        {
+          "kind": "file",
+          "path": "CONTRIBUTING.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/dashboard-status-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/llm-runtime-idle-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/llm-task-routes-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/llm-model-cache-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/llm-quality-unattributed-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/llm-empty-metering-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/runtime-event-counts-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/runtime-empty-observations-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/scm-activity-empty-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/workflow-plan-blocked-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/workflow-blocked-evidence-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/workflow-blocked-audit-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/problems-empty-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/audit-log-details-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/security-branch-read-denied-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/security-empty-events-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/compliance-owasp-legend-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/compliance-ai-act-ui-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/compliance-framework-mappings-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/compliance-attribution-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/setup-readonly-project-summary-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/setup-project-fields-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/setup-llm-fields-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/setup-save-fields-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/settings-production-freeze-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/settings-documentation-extension-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/settings-feature-flags-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/settings-label-sync-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/settings-dlq-empty-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/settings-default-fallback-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/settings-task-prompts-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/settings-legacy-identity-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/provider-key-presence-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/provider-transfer-warnings-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/retention-report-only-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/health-checks-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/self-check-summary-a29.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/self-check-details-a29.png"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py",
+        "tests/test_wiki_publish.py"
+      ],
+      "source_digest": "sha256:5cb36bc6abb63ed1054169da5fbb00d2dfa5282c0d0e7cfdfe83a23a06c89373"
+    },
+    {
+      "id": "pipeline-maintainer-captures",
+      "document": "technische Beschreibungen/README.md",
+      "heading": "## Reale SCM-Aufnahmen des Änderungsablaufs",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/slices/planning/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/pr_gates/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/review/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/evaluation/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_outcome.py"
+        },
+        {
+          "kind": "json_pointer",
+          "path": "docs/capabilities/control-matrix.json",
+          "pointer": "/controls"
+        },
+        {
+          "kind": "file",
+          "path": "CONTRIBUTING.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-issue-request.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-plan-contract.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-bound-review.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-development-completion.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-human-merge-header.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-pr-request-and-diff.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-evidence-binding.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-gate-results.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-acceptance-results.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gitea-passive-score.png"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py",
+        "tests/test_wiki_publish.py"
+      ],
+      "source_digest": "sha256:65f727db804f7b813195a97d20d4c8eaf4b31b3b175ee415ad69ebdb1131545d"
+    },
+    {
+      "id": "technical-review-original-input",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Review und erwarteter Head",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/slices/review/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/review.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/evaluation_subject.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/git_compare.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/pr_gates/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/review/tests/test_original_input.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_review_original_git.py"
+        }
+      ],
+      "proofs": [
+        "samuel/slices/review/tests/test_original_input.py::test_missing_original_does_not_fall_back_to_supplied_report",
+        "samuel/slices/review/tests/test_original_input.py::test_scrubbed_projection_has_separate_identity_and_is_rejected",
+        "samuel/slices/review/tests/test_original_input.py::test_actual_original_with_redaction_words_is_not_a_projection",
+        "tests/test_review_original_git.py::test_review_uses_immutable_git_not_current_worktree"
+      ],
+      "review_status": "reviewed",
+      "source_digest": "sha256:59602ebbd6c72ad62a4241befbd80117b578199204e535f78e4316aee6e88b5b"
+    },
+    {
+      "id": "technical-audit-writer-diagnostic",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Audit-Schreibdiagnose (#986)",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/adapters/audit/async_sink.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/audit/fanout.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/health_projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/logging.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/health/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_audit_writer_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_server_dashboard.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_audit_writer_diagnostics.py::test_wrong_key_preserves_primary_bytes_and_exposes_real_fallback",
+        "tests/test_audit_writer_diagnostics.py::test_restart_preserves_failure_and_success_resolves_only_writer_degradation",
+        "tests/test_audit_writer_diagnostics.py::test_concurrent_process_readbacks_do_not_lose_loss_counts",
+        "tests/test_server_dashboard.py::test_passive_http_exposes_persisted_writer_failure_without_probe"
+      ],
+      "review_status": "reviewed",
+      "source_digest": "sha256:2496f7ac0e7e10a0a056f96a135d9999ab396cf76b083aebbb042f1ab29a93a6"
+    },
+    {
+      "id": "technical-plan-approval-diagnostics",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Planfreigabe-Diagnose (#948)",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/approval_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/webhooks.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/acceptance.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_approval_diagnostics.py",
+        "tests/test_server_dashboard.py::test_plan_approval_ui_renders_state_and_escapes_diagnostics",
+        "samuel/adapters/api/tests/test_rest.py",
+        "tests/test_plan_approval_authority.py"
+      ],
+      "source_digest": "sha256:c2ff518cb4b00d0caafc30abc6924542f841d31075bd08156b242ad2820d2aae"
+    },
+    {
+      "id": "qualification-plan-approval-case",
+      "document": "docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md",
+      "mode": "manual",
+      "heading": "## Q08-Approvalfall für die vollständige Golden-Testliste (#948 / #994)",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/OPERATING_RULES.md"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/acceptance.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/approval_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/webhooks.py"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/slices/dashboard/handler.py",
+          "symbol": "DashboardHandler.get_logs"
+        },
+        {
+          "kind": "file",
+          "path": "config/workflows/standard.json"
+        }
+      ],
+      "proofs": [
+        "tests/test_approval_diagnostics.py",
+        "tests/test_document_contract.py",
+        "tests/test_wiki.py",
+        "tests/test_plan_approval_authority.py"
+      ],
+      "source_digest": "sha256:16c2a994a3e0465a74f903633c9879aeb8bd29dc0757e4232744964dffa14ecd"
+    },
+    {
+      "id": "dashboard-real-approval-captures",
+      "document": "docs/DASHBOARD.md",
+      "heading": "#### Reale Freigabekarten aus der Abnahme vom 19.10.2026",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/approval-negative-2026-10-19.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/approval-positive-2026-10-19.png"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/approval_diagnostics.py"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/slices/dashboard/handler.py",
+          "symbol": "DashboardHandler.get_logs"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "CONTRIBUTING.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_approval_diagnostics.py",
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py",
+        "tests/test_wiki_publish.py"
+      ],
+      "source_digest": "sha256:18dbd994865e91d8d5209088584d660d77327fce453a830c7ae8357847b8b4c3"
+    },
+    {
+      "id": "dashboard-real-merged-captures",
+      "document": "docs/DASHBOARD.md",
+      "heading": "### Reale Abschlussansicht des positiven Freigabefalls",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/workflow-merged-summary-2026-10-19.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/workflow-merged-stages-2026-10-19.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/workflow-merged-gates-2026-10-19.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/workflow-merged-acceptance-2026-10-19.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/workflow-merged-runs-2026-10-19.png"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/approval_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_outcome.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "CONTRIBUTING.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py",
+        "tests/test_wiki_publish.py",
+        "tests/test_workflow_outcome.py",
+        "tests/test_approval_diagnostics.py"
+      ],
+      "source_digest": "sha256:687fb675a4df155afb268567f3a842cc03ecdaefdec6de6cd9e87d35cc35fc5c"
+    },
+    {
+      "id": "dashboard-historical-required-gate-captures",
+      "document": "docs/DASHBOARD.md",
+      "heading": "### Historische reale Gateblockade eines negativen Subjects",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gate-block-overview-2026-10-05.png"
+        },
+        {
+          "kind": "file",
+          "path": "docs/images/product-captures/gate-block-results-2026-10-05.png"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_outcome.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/pr_gates/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/healing/bound.py"
+        },
+        {
+          "kind": "file",
+          "path": "CONTRIBUTING.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_wiki.py",
+        "tests/test_wiki_publish.py",
+        "tests/test_workflow_outcome.py",
+        "samuel/slices/pr_gates/tests/test_handler.py"
+      ],
+      "source_digest": "sha256:17788f4bb68a86404763186c6a051a8b34d14ec41b711779ab7936487e1ceee1"
+    },
+    {
+      "id": "install-dashboard-configuration",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "mode": "manual",
+      "heading": "### 4.3 Dashboard-Rekonfiguration und Produktions-Freeze",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/profiles.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/prompts.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/system_prompt.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/metering.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/factory.py"
+        },
+        {
+          "path": "samuel/slices/setup/handler.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_configuration_session.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_server_identity.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_workflow_recovery.py",
+        "tests/test_prompt_profiles.py",
+        "tests/test_host_maintenance.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_project_preparation.py",
+        "tests/test_container_project_preparation.py"
+      ],
+      "source_digest": "sha256:02d83e1c3651a7f16cd11379bd08f196dd1ffb994b1e5a8dab9942e1f3e60f9f"
+    },
+    {
+      "id": "technical-dashboard-configuration",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Operator-Konfigurationsmodus",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "path": "samuel/slices/setup/handler.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_update_command.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_container_update.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_configuration_session.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_server_identity.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_workflow_recovery.py",
+        "tests/test_host_maintenance.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_update_command.py",
+        "tests/test_container_update.py"
+      ],
+      "source_digest": "sha256:31e1179de7c521cce66dcd733d8b0f6dc952a79cbc90e58470441095d4711799"
+    },
+    {
+      "id": "technical-workflow-recovery",
+      "document": "docs/README_technical.md",
+      "heading": "### Expliziter Wiederanlauf nach einem beendeten Versuch (#920)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bus.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/bootstrap.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/ports.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/planning/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/resume/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_bound_resume.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/labels/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/labels/projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/watch/handler.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_workflow_recovery.py",
+        "tests/test_bound_resume.py",
+        "tests/test_configuration_session.py",
+        "tests/test_plan_approval_authority.py",
+        "tests/test_host_maintenance.py"
+      ],
+      "source_digest": "sha256:64cc5e1660b29b65a006dde2158fc269846f48399205f5486a245e3af7acc942"
+    },
+    {
+      "id": "technical-bound-label-projection",
+      "document": "docs/README_technical.md",
+      "heading": "### SCM-Labelstatus bei Evidence-Healing",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/labels/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/labels/projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/watch/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_outcome.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/errors.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_workflow_recovery.py",
+        "tests/test_cli_replan.py",
+        "samuel/slices/labels/tests/test_handler.py"
+      ],
+      "source_digest": "sha256:f453d4e281ae5f1b4598a8a318aec588b17c246da49a2b96705380c3eeae0f58"
+    },
+    {
+      "id": "architecture-bound-label-projection",
+      "document": "docs/SAMUEL_ARCHITECTURE_V2.1.md",
+      "heading": "### 8.8 Label-Konsistenz & Recovery",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/labels/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/labels/projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/watch/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_outcome.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/errors.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_workflow_recovery.py",
+        "tests/test_cli_replan.py",
+        "samuel/slices/labels/tests/test_handler.py"
+      ],
+      "source_digest": "sha256:f453d4e281ae5f1b4598a8a318aec588b17c246da49a2b96705380c3eeae0f58"
+    },
+    {
+      "id": "technical-problem-diagnostics",
+      "document": "docs/README_technical.md",
+      "heading": "### Problemdiagnosen",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/errors.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/logging.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/labels/projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/permission_diagnostics.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_core_errors.py",
+        "tests/test_server_dashboard.py::test_native_diagnostic_occurrences_survive_passive_problem_http",
+        "tests/test_server_dashboard.py::test_problem_view_renders_observed_detail_without_inventing_causality",
+        "samuel/slices/dashboard/tests/test_data.py::TestGetProblems",
+        "tests/test_workflow_recovery.py::test_terminal_comment_reuses_gate_remedy_without_claiming_causality",
+        "tests/test_scm_permission_diagnostics.py"
+      ],
+      "source_digest": "sha256:48e2937ac1f96dee0d48b4efc9997e459b6cac1c7b6e3d9987a4d119971abc0e"
+    },
+    {
+      "id": "technical-scm-permission-diagnostics",
+      "document": "docs/README_technical.md",
+      "heading": "### SCM-Berechtigungsdiagnosen (#897)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/permission_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/logging.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/errors.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/gitea/api.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/github/api.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_scm_permission_diagnostics.py",
+        "tests/test_doctor_branch_credential.py",
+        "tests/test_server_dashboard.py",
+        "samuel/slices/dashboard/tests/test_permission_diagnostics.py"
+      ],
+      "source_digest": "sha256:9c6dad9366542ecce9255a5cb59ea86391346ae40df10463b584fb74d419774e"
+    },
+    {
+      "id": "install-scm-permission-diagnostics",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "heading": "### SCM-Zugriffsdiagnosen lesen (#897)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/permission_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/logging.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/errors.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/gitea/api.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/github/api.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_scm_permission_diagnostics.py",
+        "tests/test_doctor_branch_credential.py",
+        "tests/test_server_dashboard.py",
+        "samuel/slices/dashboard/tests/test_permission_diagnostics.py"
+      ],
+      "source_digest": "sha256:9c6dad9366542ecce9255a5cb59ea86391346ae40df10463b584fb74d419774e"
+    },
+    {
+      "id": "install-webhook-diagnostics",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "heading": "### Webhook-Diagnose ohne neue Startsperre (#905)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/webhook_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/webhook_probe.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/webhooks.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_webhook_diagnostics.py",
+        "tests/test_server_dashboard.py"
+      ],
+      "source_digest": "sha256:62df57f47d4a0be62988275c56ece1512322a30cbd0b5a4410bc13613ae3feaa"
+    },
+    {
+      "id": "technical-webhook-diagnostics",
+      "document": "docs/README_technical.md",
+      "heading": "### Passive Webhook-Diagnose (#905)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/webhook_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/webhook_probe.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/webhooks.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_webhook_diagnostics.py",
+        "tests/test_server_dashboard.py"
+      ],
+      "source_digest": "sha256:62df57f47d4a0be62988275c56ece1512322a30cbd0b5a4410bc13613ae3feaa"
+    },
+    {
+      "id": "dashboard-webhook-diagnostics",
+      "document": "docs/DASHBOARD.md",
+      "heading": "### Webhook-Diagnose lesen (#905)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/webhook_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/webhook_probe.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/webhooks.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_webhook_diagnostics.py",
+        "tests/test_server_dashboard.py"
+      ],
+      "source_digest": "sha256:62df57f47d4a0be62988275c56ece1512322a30cbd0b5a4410bc13613ae3feaa"
+    },
+    {
+      "id": "dashboard-system-diagnostics",
+      "document": "docs/DASHBOARD.md",
+      "heading": "### Gemeinsame Betriebsdiagnose (#921)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/health_projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/webhook_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_system_diagnostics.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_server_identity.py"
+      ],
+      "source_digest": "sha256:479d3bfa7a50948f79774ff94b4179e17655a676c72a68029049a7710ee5e778"
+    },
+    {
+      "id": "install-system-diagnostics",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "heading": "### Betriebsdiagnose und nächste Schritte (#921)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/health_projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/webhook_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_system_diagnostics.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_server_identity.py"
+      ],
+      "source_digest": "sha256:479d3bfa7a50948f79774ff94b4179e17655a676c72a68029049a7710ee5e778"
+    },
+    {
+      "id": "technical-system-diagnostics",
+      "document": "docs/README_technical.md",
+      "heading": "### Gemeinsame passive Betriebsdiagnose (#921)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/data.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/health_projection.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/webhook_diagnostics.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_system_diagnostics.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_server_identity.py"
+      ],
+      "source_digest": "sha256:479d3bfa7a50948f79774ff94b4179e17655a676c72a68029049a7710ee5e778"
+    },
+    {
+      "id": "technical-manual-planning-guidance",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Auswahl automatischer und manueller Kriterien (#880)",
+      "source_digest": "sha256:26c902b51f51be493c6949ba5360ce933694c357b42e9d4d197975392154d5c0",
+      "proofs": [
+        "samuel/slices/planning/tests/test_handler.py::TestPlanningHandler::test_manual_selection_guidance_reaches_initial_and_retry_without_new_gate",
+        "samuel/adapters/llm/tests/test_prompts.py::test_package_planner_manual_guidance_preserves_human_judgment_and_automatic_checks",
+        "tests/test_acceptance_contract.py::test_manual_reason_is_bound_as_criterion_text_without_a_new_schema",
+        "tests/test_acceptance_gate_integration.py::test_native_manual_receipts_accept_only_each_bound_criterion"
+      ],
+      "sources": [
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_build_plan_prompt"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_build_retry_prompt"
+        },
+        {
+          "path": "samuel/core/prompts/planner.md",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "python_symbol",
+          "symbol": "parse_acceptance_contract"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "dashboard-manual-plan-review",
+      "document": "docs/DASHBOARD.md",
+      "mode": "manual",
+      "heading": "### Automatische und manuelle Kriterien im Plan prüfen (#880)",
+      "source_digest": "sha256:26c902b51f51be493c6949ba5360ce933694c357b42e9d4d197975392154d5c0",
+      "proofs": [
+        "samuel/slices/planning/tests/test_handler.py::TestPlanningHandler::test_manual_selection_guidance_reaches_initial_and_retry_without_new_gate",
+        "samuel/adapters/llm/tests/test_prompts.py::test_package_planner_manual_guidance_preserves_human_judgment_and_automatic_checks",
+        "tests/test_acceptance_contract.py::test_manual_reason_is_bound_as_criterion_text_without_a_new_schema",
+        "tests/test_acceptance_gate_integration.py::test_native_manual_receipts_accept_only_each_bound_criterion"
+      ],
+      "sources": [
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_build_plan_prompt"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_build_retry_prompt"
+        },
+        {
+          "path": "samuel/core/prompts/planner.md",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "python_symbol",
+          "symbol": "parse_acceptance_contract"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "pipeline-planning-prompt",
+      "document": "technische Beschreibungen/pipeline_planning.md",
+      "mode": "manual",
+      "heading": "## P4 — `_build_plan_prompt()`",
+      "source_digest": "sha256:26c902b51f51be493c6949ba5360ce933694c357b42e9d4d197975392154d5c0",
+      "proofs": [
+        "samuel/slices/planning/tests/test_handler.py::TestPlanningHandler::test_manual_selection_guidance_reaches_initial_and_retry_without_new_gate",
+        "samuel/adapters/llm/tests/test_prompts.py::test_package_planner_manual_guidance_preserves_human_judgment_and_automatic_checks",
+        "tests/test_acceptance_contract.py::test_manual_reason_is_bound_as_criterion_text_without_a_new_schema",
+        "tests/test_acceptance_gate_integration.py::test_native_manual_receipts_accept_only_each_bound_criterion"
+      ],
+      "sources": [
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_build_plan_prompt"
+        },
+        {
+          "path": "samuel/slices/planning/handler.py",
+          "kind": "python_symbol",
+          "symbol": "_build_retry_prompt"
+        },
+        {
+          "path": "samuel/core/prompts/planner.md",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/acceptance.py",
+          "kind": "python_symbol",
+          "symbol": "parse_acceptance_contract"
+        }
+      ],
+      "review_status": "reviewed"
+    },
+    {
+      "id": "technical-prompt-file-boundary",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Prompt-Dateigrenze",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/prompts.py"
+        },
+        {
+          "kind": "python_symbol",
+          "path": "samuel/core/config.py",
+          "symbol": "prompt_filename_error"
+        }
+      ],
+      "proofs": [
+        "samuel/adapters/llm/tests/test_prompts.py",
+        "tests/test_server_dashboard.py"
+      ],
+      "source_digest": "sha256:2a3625b70c3a4530d944a57af7658cad97cb3ca032805215c7ce0a0ebc8ee041"
+    },
+    {
+      "id": "technical-bound-prompt-profiles",
+      "document": "docs/README_technical.md",
+      "mode": "manual",
+      "heading": "### Gebundene Promptprofile (#878)",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/profiles.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/prompts.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/system_prompt.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/metering.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/llm/factory.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/workflow_recovery.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_prompt_profiles.py",
+        "tests/test_configuration_session.py",
+        "tests/test_workflow_recovery.py",
+        "tests/test_server_dashboard.py",
+        "tests/test_host_maintenance.py"
+      ],
+      "source_digest": "sha256:657eb94fd83a16b2cf96993cc3dc8385cda6a2fd2ece5183482740f9293f147c"
+    },
+    {
+      "id": "current-published-release-evidence",
+      "document": "docs/status/CURRENT_PRODUCT_STATUS.md",
+      "heading": "## Alpha-Testrelease v2.0.0a39",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": ".gitea/workflows/ci.yml"
+        },
+        {
+          "kind": "file",
+          "path": "Dockerfile"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.setup.yml"
+        },
+        {
+          "kind": "file",
+          "path": "pyproject.toml"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_install_smoke.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/release_gate.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/VERSIONING.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_container_release.py",
+        "tests/test_release_contract.py",
+        "tests/test_wiki.py"
+      ],
+      "source_digest": "sha256:195eedfcc0f2c01c60ec9c410db15272bbf015a48efe48376e5c9dcd63e63593"
+    },
+    {
+      "id": "operating-configuration-authority",
+      "document": "docs/OPERATING_RULES.md",
+      "mode": "manual",
+      "heading": "### R15a — Explizite Schreibauthority für Dashboard-Konfiguration",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_mode.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/llm_configuration.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/dashboard/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.setup.yml"
+        },
+        {
+          "path": "samuel/slices/setup/handler.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        }
+      ],
+      "proofs": [
+        "tests/test_configuration_session.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_container_release.py",
+        "tests/test_host_maintenance.py",
+        "tests/test_container_maintenance.py"
+      ],
+      "source_digest": "sha256:39fd9cc2a94f13728eaee291c2a0220e4d012eab14b43e7082bd0ce0668a722b"
+    },
+    {
+      "id": "container-beta-lifecycle-scope",
+      "document": "docs/CONTAINER_RELEASE_OPERATIONS.md",
+      "heading": "## #1090 Beta-Lifecycle-Auftrag",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.setup.yml"
+        },
+        {
+          "kind": "file",
+          "path": "docs/OPERATING_RULES.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/adr/0706-atomic-release-layout.md"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "path": "samuel/release_trust.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/local_release.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/configuration_session.py",
+          "kind": "file"
+        },
+        {
+          "path": "samuel/core/configuration_mode.py",
+          "kind": "file"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/verifier_toolchain.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/test_runner.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_installed_update_preparation.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_update_command.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_container_update.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py",
+        "tests/test_wiki.py",
+        "tests/test_container_init.py",
+        "tests/test_project_binding.py",
+        "tests/test_cli_identity.py",
+        "tests/test_container_onboarding.py",
+        "tests/test_release_trust.py",
+        "tests/test_local_release.py",
+        "tests/test_host_maintenance.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_release_bundle.py",
+        "tests/test_container_bootstrap.py",
+        "tests/test_project_preparation.py",
+        "tests/test_container_project_preparation.py",
+        "tests/test_oci_update_contract.py",
+        "tests/test_release_source.py",
+        "tests/test_oci_update_preparation.py",
+        "tests/test_update_dashboard.py",
+        "tests/test_update_bindings.py",
+        "tests/test_update_installer.py",
+        "tests/test_operator_installation.py",
+        "tests/test_installed_operator_entry.py",
+        "tests/test_update_file_capture.py",
+        "tests/test_update_metadata.py",
+        "tests/test_update_metadata_application.py",
+        "tests/test_update_metadata_recovery.py",
+        "tests/test_installed_update_preparation.py",
+        "tests/test_update_command.py",
+        "tests/test_container_update.py",
+        "tests/test_update_metadata_restoration.py"
+      ],
+      "source_digest": "sha256:799192afd87616207e84951c338b959269cef062f103f98cbd6f6fe1b8029073"
+    },
+    {
+      "id": "install-local-identity-bootstrap",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "heading": "### 4.4 Lokale Dashboard-Identitäten und Cutover",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/auth/local.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/identity.py"
+        },
+        {
+          "kind": "file",
+          "path": "config/auth.json"
+        },
+        {
+          "kind": "file",
+          "path": "docs/adr/0422-local-dashboard-identity.md"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/identity.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_cli_identity.py",
+        "tests/test_server_identity.py"
+      ],
+      "source_digest": "sha256:ada014bafe66faa16338c90b50d6af0827ccc92ee226a21b4f32236ff692d709"
+    },
+    {
+      "id": "install-oci-user-path",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "heading": "### 9.1 OCI-Erstinstallation auf einem leeren Docker-Host (#970)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.setup.yml"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/local_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/release_trust.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_container_onboarding.py",
+        "tests/test_container_init.py",
+        "tests/test_container_readiness.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_release_bundle.py",
+        "tests/test_container_bootstrap.py",
+        "tests/test_project_preparation.py",
+        "tests/test_container_project_preparation.py",
+        "tests/test_release_source.py",
+        "tests/test_installed_operator_entry.py"
+      ],
+      "source_digest": "sha256:7c1eb1fa916b7bff223bdb1a8c1387f46d4b9f30bf5620c9f31e3565d9731ae1"
+    },
+    {
+      "id": "install-oci-production-start",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "heading": "### Setup abschließen und Produktion starten",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.yml"
+        },
+        {
+          "kind": "file",
+          "path": "docker-compose.setup.yml"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_container_onboarding.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_container_readiness.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/handler.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/slices/setup/env_io.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_container_onboarding.py",
+        "tests/test_container_readiness.py",
+        "tests/test_configuration_mode.py",
+        "tests/test_container_maintenance.py",
+        "tests/test_project_preparation.py",
+        "tests/test_container_project_preparation.py",
+        "tests/test_installed_operator_entry.py"
+      ],
+      "source_digest": "sha256:fd243e7dc7bd728cd49087240a424f64735ffd72825ca3a3673a3234137a12bb"
+    },
+    {
+      "id": "install-oci-update-boundary",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "heading": "### 12.1 Ehrliche Updategrenze der Alpha-Serie",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "samuel/local_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/state/sqlite.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/release_trust.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/adapters/api/auth.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/project_binding.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/verifier_toolchain.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/test_runner.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_update_command.py"
+        },
+        {
+          "kind": "file",
+          "path": "tests/test_container_update.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_oci_update_contract.py",
+        "tests/test_local_release.py",
+        "tests/test_container_release.py",
+        "tests/test_oci_update_preparation.py",
+        "tests/test_update_dashboard.py",
+        "tests/test_update_bindings.py",
+        "tests/test_update_command.py",
+        "tests/test_container_update.py"
+      ],
+      "source_digest": "sha256:5e1a910fb925f151eee69355cfff2aa8b0872f1986475fbf0c20ff1b6450c149"
+    },
+    {
+      "id": "install-oci-controlled-update",
+      "document": "docs/INSTALL_REFERENCE.md",
+      "heading": "### Kontrolliertes OCI-Update und gebundene Fortsetzung (#1090)",
+      "mode": "manual",
+      "review_status": "reviewed",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/cli.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/core/configuration_session.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/local_release.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/server.py"
+        },
+        {
+          "kind": "file",
+          "path": "samuel/verifier_toolchain.py"
+        }
+      ],
+      "proofs": [
+        "tests/test_update_command.py",
+        "tests/test_container_update.py",
+        "tests/test_update_dashboard.py",
+        "tests/test_host_maintenance.py",
+        "tests/test_update_metadata_recovery.py",
+        "tests/test_update_metadata_restoration.py"
+      ],
+      "source_digest": "sha256:070fdd009fbe659dee19bc3a8aa41e280704f88845bd0fac1fcffb45fad7bf53"
+    },
+    {
+      "id": "single-project-lifecycle-qualification-status",
+      "document": "docs/status/CURRENT_PRODUCT_STATUS.md",
+      "heading": "## Entwicklung des Einzelprojekt-Lifecycles #1090 — 15.11.2026",
+      "mode": "manual",
+      "sources": [
+        {
+          "kind": "file",
+          "path": "tools/samuel-container"
+        },
+        {
+          "kind": "file",
+          "path": "tools/container_init.py"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL.md"
+        },
+        {
+          "kind": "file",
+          "path": "docs/CONTAINER_RELEASE_OPERATIONS.md"
+        },
+        {
+          "kind": "file",
+          "path": ".gitea/workflows/ci.yml"
+        },
+        {
+          "kind": "file",
+          "path": "docs/INSTALL_REFERENCE.md"
+        }
+      ],
+      "proofs": [
+        "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
+        "tests/test_container_maintenance.py",
+        "tests/test_container_update.py",
+        "tests/test_wiki.py"
+      ],
+      "source_digest": "sha256:39bc76ae7f64ea48d46a71a9880cc0a05aa2ded0678dd2f0e7e6048e65f0e066",
+      "review_status": "reviewed"
+    }
+  ]
+}
