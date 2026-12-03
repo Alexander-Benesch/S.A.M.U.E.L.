@@ -5,7 +5,7 @@
 <!-- /Pfadanzeige -->
 
 <!-- Originaldatei: docs/INSTALL.md -->
-<!-- Quellenfassung: 5ddc89317b01e4b910e33d27a5be875713784e58 -->
+<!-- Quellenfassung: 200e46765fb353d6c67741bfb80fd7b96b60335a -->
 
 <!-- Anfang Originaltext -->
 
@@ -91,7 +91,7 @@ samuel dashboard --configuration-mode setup --host 127.0.0.1 --port 7777
 
 Die Installation prüft ihre lokale Testausführung mit einer absichtlich fehlschlagenden und einer erfolgreichen Probe in einem temporären Verzeichnis. Das Zielrepository bleibt dabei unverändert. Enthält ein Auftrag ein `[TEST]`-Kriterium, braucht er einen ausführbaren Projekttest. Beim Planen wird der Aufruf geprüft, in Gate 11 läuft der ausgewählte Test am Kandidatenstand. Ein eigener Projektbefehl lässt sich über `test_cmd` mit dem Platzhalter `{test}` in der S.A.M.U.E.L.-Konfiguration `config/eval.json` hinterlegen. Der erforderliche CI-Status am Pull Request stammt aus der CI des Projekts.
 
-Ein Anbieter genügt. Beim Prüfen und Speichern sendet S.A.M.U.E.L. eine kurze Modellanfrage, für die Anbieterkosten entstehen können. Lässt du die Modell-ID leer, prüft die Einrichtung den Anbieterstandard. Planning, Implementation, Review, Healing und Evaluation übernehmen diesen Standard. Unter **Einstellungen → LLM Task Configuration** kannst du im Leerlauf einzelne Aufgaben ändern. Dort lässt sich auch die Fallback-Reihenfolge bearbeiten. Unter **LLM & Kosten** sind Modellkatalog und Benchmarks getrennt aktualisierbar. Der öffentliche Katalog benötigt keinen Schlüssel. Für Benchmarks wird ein kostenloser OpenRouter-API-Key benötigt.
+Ein Anbieter genügt. Beim Prüfen und Speichern sendet S.A.M.U.E.L. eine kurze Modellanfrage, für die Anbieterkosten entstehen können. Lässt du die Modell-ID leer, prüft die Einrichtung den Anbieterstandard. Planning, Implementation, Review, Healing und Evaluation übernehmen diesen Standard. Unter **Settings → LLM Task Configuration** kannst du im Leerlauf einzelne Aufgaben ändern. Dort lässt sich auch die Fallback-Reihenfolge bearbeiten. Unter **LLM & Kosten** sind Modellkatalog und Benchmarks getrennt aktualisierbar. Der öffentliche Katalog benötigt keinen Schlüssel. Für Benchmarks wird ein kostenloser OpenRouter-API-Key benötigt.
 
 Die nächsten Schritte zeigt [Projekt anbinden und Betrieb starten](setup.md). Einzelheiten zu Projektpfaden, Berechtigungen, Branchschutz, Diensten und Fehlerdiagnose stehen in der [technischen Betriebsreferenz](quellen/install.md).
 

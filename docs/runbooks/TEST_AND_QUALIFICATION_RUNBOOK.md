@@ -4,6 +4,19 @@
 
 Für neue Testinstallationen empfehlen wir das öffentliche Docker-Image **v2.0.0a49**. Den Installer aus dem GitHub-Release auf dem Docker-Host ausführen. [Installationsanleitung](../INSTALL.md#auf-einem-docker-host-installieren)
 
+### Bedienprobe am veröffentlichten Installer
+
+Auf einem leeren Testhost und in einem eigenen Wegwerf-Repository den versionierten Download installieren. Für jeden Befund Rolle, sichtbaren Wortlaut, tatsächliche Klickfolge, erreichbares Eingabefeld, Ergebnis nach Speichern und Ergebnis der erneuten Prüfung festhalten. Einen Link im Browser öffnen und das Ziel mit der erforderlichen Rolle prüfen. Ein HTTP-Erfolg ohne sichtbare Einstellung genügt als Nachweis nicht.
+
+| Probe | Nachweis für die Abnahme |
+| --- | --- |
+| Einrichtung und Labels | Fehlendes Operator-Konto, fehlende Labels und unzureichendes Schreibrecht gezielt auslösen. Den Hinweis befolgen, mit berechtigtem Repository-Zugang speichern, Labels im SCM und den erneuten Doctor-Befund prüfen. |
+| Branchschutz und Runner | Eingeschränkten Bot verwenden. Aus der Diagnose den Branchschutz des angezeigten Repositorys separat prüfen. Den Runner-Link bis zur konkreten SCM-Zeile mit Label und Status verfolgen und den vorhandenen PR-Job vergleichen. |
+| Rollen und Modellrouting | Als Operator muss Einrichtung ausgeblendet sein. Eine Aufgabenroute unter Settings speichern, neu laden und zurücksetzen. Alle fünf Routen live prüfen. Bei offenem Auftrag die Sperre und die angezeigte Issue-Nummer prüfen. |
+| Zurück zum Betrieb | Als Admin einen Zugang ändern, als Operator anmelden, erneut prüfen und ein Test-Issue bis zur vorgesehenen menschlichen Planfreigabe bearbeiten lassen. |
+
+Führt ein Hinweis zu einem falschen, ausgeblendeten oder gesperrten Feld, den Befund offen lassen. Einen funktionierenden Umweg und die Klickfolge getrennt im Testprotokoll erfassen. Im Releasevermerk angeben, welche Wege mit dem tatsächlich heruntergeladenen Image bestanden haben.
+
 ## Historischer Testrelease v2.0.0a29 — 09.10.2026
 
 PR #989 und #980 sind menschlich gemergt und in a29 veröffentlicht.

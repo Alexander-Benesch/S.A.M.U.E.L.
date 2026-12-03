@@ -6,7 +6,7 @@
 
 **Auditdatum:** 2026-10-10
 **Geprüfter Ausgangscommit:** `b59b1fc3def41ce73fef1cf29841a2e6ffbe8db7`
-**Geprüfter Quelldigest:** `sha256:2c38177df04ee8946e966449c17f0dc909171fea493dc21dc9bd70f14e6397b7`
+**Geprüfter Quelldigest:** `sha256:ddef023d90d7646cfa2e03033719258fca84a7cace41379f8bbdc6e9499149dd`
 **Schema:** `1.0`
 
 ## Diese Nachweise lesen

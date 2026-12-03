@@ -4,7 +4,7 @@ All notable changes to S.A.M.U.E.L. v2.
 
 ## [2.0.0a49] - 2026-12-03
 
-- Im Tab **Einrichtung** legt der Admin ein separates Operator-Konto an. Der Operator kann unter **Einstellungen** Modellrouten und Fallbacks ändern.
+- Im Tab **Einrichtung** legt der Admin ein separates Operator-Konto an. Der Operator kann unter **Settings** Modellrouten und Fallbacks ändern.
 - Beim verwalteten Docker-Installer können Admins die Repository- und Anbieterzugänge im Dashboard ändern. Der Dienst übernimmt die geprüften Werte beim Speichern. Bei laufender Arbeit nennt die Oberfläche den betroffenen Auftrag.
 - Doctor und Dashboard zeigen den letzten separaten Branchschutznachweis und verlinken zur Runnerliste des Zielrepositorys. Scheitert eine Modellanfrage, zeigt der Auftrag den Fehler und den Weg zur Neuplanung.
 

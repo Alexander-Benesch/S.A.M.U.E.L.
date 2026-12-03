@@ -37,15 +37,23 @@ Am Kandidaten Vertrag, Head und die betroffene Kriterien-ID vergleichen. Bei `ma
 
 ### Die Modellroute scheitert
 
-Die wirksame Aufgabenroute einschließlich Zeitfenster mit dem fehlgeschlagenen Aufruf vergleichen. Als Operator unter **Diagnose → Modellzugänge live prüfen** genau die Route prüfen. Je nach Befund Endpunkt, Zugang oder Modell-ID korrigieren und die Änderung übernehmen. Bei einem Budgetstopp das [Auftragsbudget](configuration.md) getrennt prüfen.
+Die wirksame Aufgabenroute einschließlich Zeitfenster mit dem fehlgeschlagenen Aufruf vergleichen. Als Operator **Diagnose → Modellzugänge live prüfen** wählen. Die Anzeige nennt alle fünf Aufgaben. Lies bei der betroffenen Aufgabe Anbieter und Ergebnis. Je nach Befund Endpunkt, Zugang oder Modell-ID korrigieren und die Änderung übernehmen. Bei einem Budgetstopp das [Auftragsbudget](configuration.md) getrennt prüfen.
 
 **Erfolgskontrolle.** Die Routenprobe gelingt. Beim nächsten zulässigen Aufruf Modellkennung, Antwort und Verbrauch für die Aufgabe kontrollieren.
 
-### SCM-Rechte reichen für die Abfrage nicht aus
+### Branchschutz und externer CI-Runner
 
-Zielrepository und verwendete SCM-Identität prüfen. Die erforderliche Leseberechtigung für die betroffene Abfrage im SCM durch die zuständige Person prüfen lassen. Eine fehlende Leseberechtigung lässt die Schutzregel selbst offen.
+Bei **Branch-Protection (Release)** mit HTTP 403 als Dashboard-Admin **Diagnose → Branchschutz prüfen** öffnen. Kontrolliere Server und Repository im Dialog. Gib einen temporären SCM-Zugang ein, der die Schutzregel dieses Repositorys lesen darf, und wähle **Jetzt prüfen**. Bei einer gültigen Regel verschwindet der Fehler. Die nächste normale Projektprüfung verwendet wieder den Runtime-Bot. Fehlt ihm das Leserecht, nennt der Hinweis für eine Stunde den letzten bestandenen separaten Check. Eine tatsächlich fehlende Schutzregel muss ein Berechtigter im SCM einrichten und danach erneut prüfen.
 
-**Erfolgskontrolle.** Die wiederholte Abfrage liefert den tatsächlichen Branchschutz für den Zielbranch.
+Bei **CI-Runner für Pull Requests** in Gitea erst **Runner im Zielrepository ansehen**, dann **Einstellungen im Zielrepository öffnen** wählen. Der zweite Klick öffnet Gitea. Melde dich dort mit einem für diese Repository-Einstellungen berechtigten SCM-Konto an. Vergleiche das geforderte `runs-on`-Label mit der Runnerzeile und dem Online-Status. `Idle` bzw. `Leerlauf` bedeutet, dass der registrierte Runner gerade keinen Job bearbeitet. Ein bereits bestandener PR-Job und ein eingeschränkter Zugriff des Bots auf die Runnerliste können gleichzeitig angezeigt werden. Das Dashboard-Konto und das Konto in Gitea haben getrennte Rechte.
+
+### Fehlende Workflow-Labels ergänzen
+
+Öffne als Admin **Einrichtung → 1. Repository und Arbeitskopie → Repository prüfen**. Das Ergebnis am Button nennt die fehlenden Labels. Aktiviere **Fehlende Workflow-Labels im gewählten Repository anlegen** und speichere die Einrichtung. Bei der Ersteinrichtung heißt der Button **Prüfen und starten**, nach dem Start des verwalteten Dienstes **Prüfen und speichern**. Meldet das Speichern fehlendes Schreibrecht, prüfe das Repository-Konto und dessen Berechtigung im Zielrepository. Erneut speichern und unter **Diagnose → Projekt erneut prüfen** kontrollieren, dass der Labelbefund verschwunden ist.
+
+### Docker-Arbeitskopie nach einem Hostwechsel prüfen
+
+Zeigt **Diagnose** einen Fehler bei **Project binding (local source)**, auf dem Dockerhost `sudo /usr/local/bin/samuel doctor` aufrufen. Bei `project_source_identity_changed` unterscheidet sich die Identität des eingebundenen Verzeichnisses von der registrierten Quelle. Prüfe, ob das ursprüngliche Volume mit der registrierten Arbeitskopie am vorgesehenen Hostpfad eingehängt ist. Ein identischer Verzeichnisname allein reicht nicht aus. In a49 öffnet der Diagnoseknopf hier ein schreibgeschütztes Feld. Die Prüfung nach Wiederherstellung der ursprünglichen Quelle wiederholen. Wer eine andere Arbeitskopie verwenden möchte, folgt dem Betriebsweg für die [OCI-Projektbindung](../getting-started/setup.md).
 
 ### Push oder PR nach einem Abbruch klären
 

@@ -60,10 +60,10 @@ Der **Systemprompt** gibt dem Modell Arbeitsanweisungen für seine Aufgabe. Betr
 
 ### Modellrouten und Prompts gemeinsam aktivieren
 
-1. **Konfiguration bearbeiten.** Nach der Ersteinrichtung öffnet ein berechtigter Operator im Konfigurationstab **Konfiguration bearbeiten**. Dazu müssen laufende und wartende Aufträge abgeschlossen sein. Während der Bearbeitung beginnt keine neue Arbeit.
+1. **Konfiguration bearbeiten.** Für die einzelne Aufgabenroute im laufenden Dashboard unter **Settings → LLM Task Configuration** direkt **edit** wählen und speichern. Prompts bearbeitet der Admin. Die folgenden Entwurfsschritte gelten für eine ausdrücklich geöffnete Bearbeitung, etwa wenn im Setup während der Hostwartung **Konfiguration bearbeiten** angeboten wird.
 2. **Aufgabe und Prompt auswählen.** Im Taskeditor lassen sich Anbieter, Modell-ID und Arbeitsanweisung zuweisen. Für einen Prompt sind eine allgemeine Fassung sowie Varianten je Anbieter oder Modell möglich. S.A.M.U.E.L. sucht zuerst eine lesbare Modellvariante, dann eine Anbietervariante und schließlich den allgemeinen Betreiberprompt. Fehlt eine passende eigene Fassung, verwendet es den mitgelieferten Pakettext. Das Entfernen einer Variante gibt die nächstniedrigere Fassung frei.
 3. **Entwurf prüfen.** Speichern hält die Änderungen zunächst im gemeinsamen Entwurf fest. Die Vorschau zeigt für Aufgaben-, Zeitfenster- und Ersatzrouten die wirksame Promptquelle, ihre Prüfsumme und die Einordnung als Referenz- oder eigene Konfiguration. Damit lässt sich vorab erkennen, welche Routen eine gemeinsam verwendete Datei betrifft.
-4. **Ausdrücklich aktivieren.** **Übernehmen und Betrieb fortsetzen** validiert und aktiviert Routen und Prompts gemeinsam, ohne Dienstneustart. Der Betreiber kann den Entwurf auch verwerfen. Nach einem Abbruch lässt sich der vorherige Stand über den vorgesehenen Wiederherstellungsweg zurückholen.
+4. **Ausdrücklich aktivieren.** Im Entwurf aktiviert **Übernehmen und Betrieb fortsetzen** Routen und Prompts gemeinsam. Während einer Hostwartung heißt die Aktion **Übernehmen (Setup bleibt aktiv)**. Der Betreiber kann den Entwurf auch verwerfen. Nach einem Abbruch lässt sich der vorherige Stand über den vorgesehenen Wiederherstellungsweg zurückholen.
 
 ## Verbrauch, Kosten und Qualität beurteilen
 

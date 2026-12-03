@@ -6,6 +6,8 @@
 
 Bei der Docker-Erstinstallation wählst du den Anmeldenamen für dein Dashboard-Konto (Vorgabe `admin`) und vergibst ein Passwort. Der Installer prüft Release und Image automatisch. Im Tab **Einrichtung** legst du als Admin ein separates Operator-Konto an und wählst Repository, optional den Branch und den Modellzugang. Mit **Prüfen und starten** wird das Projekt ausgecheckt und der Betrieb gestartet. [Release auf GitHub](https://github.com/Alexander-Benesch/S.A.M.U.E.L./releases/tag/v2.0.0a49)
 
+Bei der Bedienprobe mit v2.0.0a49 waren Branchschutzprüfung, Runnerliste in Gitea und das Speichern einer einzelnen Modellroute als Operator erreichbar. Zwei Diagnoseknöpfe führen noch nicht zur passenden Abhilfe. Bei fehlenden Labels unter **Einrichtung → Repository prüfen** die fehlenden Namen anzeigen und ihre Anlage wählen. Bei `project_source_identity_changed` im CLI-Doctor muss der Betreiber auf dem Dockerhost die registrierte Arbeitskopie prüfen. Das Feld **Lokaler Projektordner** ist hierfür schreibgeschützt. Die Bedienabnahme für diese beiden Direktwege ist offen.
+
 ## Belegter Betrieb
 
 Für die Einschätzung eines Einsatzes lohnt sich ein Blick auf den jeweiligen Lauf. Was wollte das Team ändern? Kam die Änderung im Zielbranch an? Und für welchen Produktstand ist das belegt? Ein erfolgreicher Auftrag beantwortet diese Fragen für die dabei verwendeten Werkzeuge und Einstellungen. Ob ein anderer Anschluss schon unter denselben Bedingungen erprobt wurde, ist eine eigene Frage.

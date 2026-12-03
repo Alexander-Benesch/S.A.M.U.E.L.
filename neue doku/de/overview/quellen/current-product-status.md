@@ -4,7 +4,7 @@
 [Startseite](../../index.md) → [S.A.M.U.E.L. verstehen](../index.md) → [Produktgrundlagen](index.md) → **Current Product Status**
 <!-- /Pfadanzeige -->
 
-<!-- Quellenfassung: 79847689d18466308e99a4394943687d5ce276b1 -->
+<!-- Quellenfassung: 4f97109dcf69715facfdd919914868e311b75186 -->
 <!-- Originaldatei: docs/status/CURRENT_PRODUCT_STATUS.md -->
 
 Fachauszug aus `docs/status/CURRENT_PRODUCT_STATUS.md`.

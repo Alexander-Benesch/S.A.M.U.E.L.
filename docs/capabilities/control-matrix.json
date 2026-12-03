@@ -3,7 +3,7 @@
   "audit": {
     "date": "2026-10-10",
     "baseline_commit": "b59b1fc3def41ce73fef1cf29841a2e6ffbe8db7",
-    "source_digest": "sha256:2c38177df04ee8946e966449c17f0dc909171fea493dc21dc9bd70f14e6397b7",
+    "source_digest": "sha256:ddef023d90d7646cfa2e03033719258fca84a7cace41379f8bbdc6e9499149dd",
     "scope": "Tracked non-generated shipped reference-worker paths, policy and proof sources, active public claims including manual history, source-bound documentation, and audited Gitea merge controls; local/untracked files and generated references are excluded",
     "reviewed_active_documents": [
       "CHANGELOG.md",

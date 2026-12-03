@@ -1594,7 +1594,7 @@
       "document": "docs/README_technical.md",
       "mode": "manual",
       "heading": "## 23. Deterministischer Wiki-Build",
-      "source_digest": "sha256:af992979d534f14d7d8f7f24c41d31a539cefb1bfac63d63b52f8527b5ea673f",
+      "source_digest": "sha256:1c821098186094e3f411c4d8a671aff37fdecf73cb342346a6f95c3b294410c1",
       "proofs": [
         "tests/test_wiki.py::test_checked_in_wiki_impact_is_empty",
         "tests/test_wiki.py::test_wiki_impact_maps_stale_source_section_to_page",
@@ -1652,7 +1652,7 @@
       "document": "docs/README_technical.md",
       "mode": "manual",
       "heading": "## 24. Providerneutraler Git-Wiki-Publisher",
-      "source_digest": "sha256:a502621e2786f7c01bdde2d428245f2350e691a74f6a5463522266911f33f7fc",
+      "source_digest": "sha256:6d01292d30d7a309529df7c0806c02c6820cadfffdcbc37ae60591c1330499b8",
       "proofs": [
         "tests/test_wiki_publish.py::test_projection_maps_home_sidebar_and_bound_source_links",
         "tests/test_wiki_publish.py::test_publish_and_idempotent_noop_on_local_git_remote",
@@ -2758,7 +2758,7 @@
         "tests/test_release_source.py",
         "tests/test_installed_operator_entry.py"
       ],
-      "source_digest": "sha256:5607ce6bc98b1ad61c8b3d0ee0a33e4229dc8141a133cca10d68f4c70aec30b3"
+      "source_digest": "sha256:c6194107e4204370f5739612dd81828edfda5b225a3bd4054f3716847ad83437"
     },
     {
       "id": "technical-current-development-contract",
@@ -3051,7 +3051,7 @@
         "tests/test_container_project_preparation.py",
         "tests/test_update_dashboard.py"
       ],
-      "source_digest": "sha256:791f2add02b0954cd68532e9eaf0ca610aedd86ad1abf96fad4f17729f0f286f",
+      "source_digest": "sha256:7abfe4d7622f22386c34a9fb981eac4d23cc50f04a658af585e376c238cc5246",
       "review_status": "reviewed"
     },
     {
@@ -3195,7 +3195,7 @@
         "tests/test_container_update.py",
         "tests/test_update_metadata_restoration.py"
       ],
-      "source_digest": "sha256:45a26b449597c635a81295d408528f003c9e48a679bfa9cec2508dee824e6323",
+      "source_digest": "sha256:0412cef87cab77c09bd7bd1f0d7094492e0dee0557312581c07f404f11563032",
       "review_status": "reviewed"
     },
     {
@@ -3345,7 +3345,7 @@
         "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
         "tests/test_wiki.py"
       ],
-      "source_digest": "sha256:df18bdbb71cf2ab4758f5770157cedb3adef079cbd14e11e5c45ccfd6609ba5d",
+      "source_digest": "sha256:01ef5a1f8a528c46055fe9edcb23a7e46bfb17930af179f40681be839a77ea7e",
       "review_status": "reviewed"
     },
     {
@@ -3449,7 +3449,7 @@
         "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
         "tests/test_wiki.py"
       ],
-      "source_digest": "sha256:1b6e0f29e1f864562489b7a634a52c7a84b0d32ff6cbc7eecbea63954d5b7d46",
+      "source_digest": "sha256:1d08e9f72ce3e492dfc8ca91b2dd321bef063f9dbbd75fad2109e4bb33fd1f69",
       "review_status": "reviewed"
     },
     {
@@ -3513,7 +3513,7 @@
         "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
         "tests/test_wiki.py"
       ],
-      "source_digest": "sha256:2ff23a167f32239f64b616f479606433690c67a95f9284c4755636aab253ae11",
+      "source_digest": "sha256:626247f56b29900b790ac554a5406b60be5ea8b5baa7385a47f54d1b148fe97d",
       "review_status": "reviewed"
     },
     {
@@ -3605,7 +3605,7 @@
         "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered",
         "tests/test_wiki.py"
       ],
-      "source_digest": "sha256:1b9e7a6a01f7fa8613a9ad28ebdd3260655fa45ce7bde768093765318f54e63c",
+      "source_digest": "sha256:b7b23a6aa6c7b1d74c09b58222faf29e584f22b791a75d0645cc0e256853cd6f",
       "review_status": "reviewed"
     },
     {
@@ -3630,7 +3630,7 @@
       "proofs": [
         "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered"
       ],
-      "source_digest": "sha256:d06dee9d9430b4c4fdd73a5b83b558cc37042bfd0ff592b4b667b63c7cb4ab45",
+      "source_digest": "sha256:4ebffac6ea9a89b8fabd41197f86872a7b3ac2a247f249328c7bfb5a881f0136",
       "review_status": "reviewed"
     },
     {
@@ -3655,7 +3655,7 @@
       "proofs": [
         "tests/test_document_contract.py::test_checked_in_document_contract_is_valid_and_rendered"
       ],
-      "source_digest": "sha256:d06dee9d9430b4c4fdd73a5b83b558cc37042bfd0ff592b4b667b63c7cb4ab45",
+      "source_digest": "sha256:4ebffac6ea9a89b8fabd41197f86872a7b3ac2a247f249328c7bfb5a881f0136",
       "review_status": "reviewed"
     },
     {
@@ -3930,7 +3930,7 @@
         "tests/test_wiki.py",
         "tests/test_wiki_publish.py"
       ],
-      "source_digest": "sha256:78ef84e9f1f783600829ac451057fe36e30cad6ff9122e96f2091c97ee370037"
+      "source_digest": "sha256:69be8de844ffe4dca9904fdb008a3ee2e6a40ad35c20190900ad0544af5a86c1"
     },
     {
       "id": "dashboard-maintainer-captures",
@@ -5569,7 +5569,7 @@
         "tests/test_release_contract.py",
         "tests/test_wiki.py"
       ],
-      "source_digest": "sha256:35a4f41b70000b3796b1267bc9dabeb0330fa9eab3e114eb232cfaa4f16cb3b0"
+      "source_digest": "sha256:9989839ee3fe3ce0e531a0c46ccdc8c80ab9f9d9f4e9f9df92d4c9ae7a3e4f23"
     },
     {
       "id": "operating-configuration-authority",
@@ -6076,7 +6076,7 @@
         "tests/test_container_update.py",
         "tests/test_wiki.py"
       ],
-      "source_digest": "sha256:cf384a8b93cf84f7c56abe6cd8966bc06358f350122a656ed1fc851c6f13c509",
+      "source_digest": "sha256:1eafe9be245ec7a600d9459229094de466bf49cf804b1deddddb8550fe5fc9e4",
       "review_status": "reviewed"
     }
   ]

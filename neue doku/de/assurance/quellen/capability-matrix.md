@@ -4,7 +4,7 @@
 [Startseite](../../index.md) → [Prüfungen und Nachweise](../index.md) → [Kontroll- und Prüfreferenzen](index.md) → **S.A.M.U.E.L. Capability-/Wirksamkeitsmatrix**
 <!-- /Pfadanzeige -->
 
-<!-- Quellenfassung: c4e10bdaaca1cd98cbb123595e2dfc39697632e7 -->
+<!-- Quellenfassung: 6832a35912383d829f61f1d0625dd59f81227b9e -->
 <!-- Originaldatei: docs/CAPABILITY_MATRIX.md -->
 
 Fachauszug aus `docs/CAPABILITY_MATRIX.md`.
@@ -19,7 +19,7 @@ Eine Fähigkeit kann im Code vorhanden sein, in der eigenen Installation aber au
 
 **Auditdatum:** 2026-10-10
 **Geprüfter Ausgangscommit:** `b59b1fc3def41ce73fef1cf29841a2e6ffbe8db7`
-**Geprüfter Quelldigest:** `sha256:2c38177df04ee8946e966449c17f0dc909171fea493dc21dc9bd70f14e6397b7`
+**Geprüfter Quelldigest:** `sha256:ddef023d90d7646cfa2e03033719258fca84a7cace41379f8bbdc6e9499149dd`
 **Schema:** `1.0`
 
 ## Diese Nachweise lesen

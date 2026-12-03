@@ -4,7 +4,7 @@
 [Startseite](../../index.md) → [Einrichten und betreiben](../index.md) → [Betriebsreferenzen](index.md) → **Dashboard: Funktionen, Einstellungen und Datenquellen**
 <!-- /Pfadanzeige -->
 
-<!-- Quellenfassung: f097caaeabed41642c9bad7f019b3d76fafd3299 -->
+<!-- Quellenfassung: 198ac5edda9e61b11e26f0b0cbe96e3b94af45c0 -->
 <!-- Originaldatei: docs/DASHBOARD.md -->
 
 Fachauszug aus `docs/DASHBOARD.md`.

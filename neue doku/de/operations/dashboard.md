@@ -11,7 +11,7 @@ Bei lokaler Anmeldung bestimmt die Rolle, welche Ansichten und Aktionen verfügb
 
 Beim Anlegen eines Kontos wählst du **Admin** oder **Operator**. Der Admin verwaltet die Einrichtung und kann den Betriebsstatus lesen. Der Operator kann die Betriebsansichten lesen, den Modellkatalog aktualisieren und im Leerlauf das Modellrouting bearbeiten. Für Operatoränderungen sind die bereits gebundenen Anbieter des Standard-/Fallback-Routings bzw. der bestehenden Aufgabenroute maßgeblich. Besondere Endpunkt- oder Promptvorgaben bleiben in der Adminverwaltung. Bestehende Spezialrollen behalten ihre Zuordnung.
 
-Unter **Einstellungen → Operator-Konfiguration** erstellst du einen versionierten Entwurf. Eine notwendige Passwortbestätigung erscheint bei der Aktion. Übernehmen oder Verwerfen beendet die Bearbeitung; ein Kontowechsel ändert den Betriebsmodus nicht. Bei aktiver Arbeit greift weiterhin die bestehende Leerlaufprüfung.
+Für einzelne Modellrouten verwendest du **Settings → LLM Task Configuration → edit**. Für einen ausdrücklich geöffneten Konfigurationsentwurf zeigt **Settings → Operator-Konfiguration** den Bearbeitungsstand. Eine notwendige Passwortbestätigung erscheint bei der Aktion. Übernehmen oder Verwerfen beendet die Bearbeitung; ein Kontowechsel ändert den Betriebsmodus nicht. Bei aktiver Arbeit greift weiterhin die bestehende Leerlaufprüfung.
 
 ## Die passende Ansicht öffnen
 
@@ -71,16 +71,16 @@ Die Workflowansicht unterscheidet den Zustand des Versuchs, das SCM-Label und de
 
 </details>
 
-**Gilt mein geänderter Prompt schon für den nächsten Auftrag?** Unter *Einstellungen* im Konfigurationsmodus die Vorschau der betroffenen Aufgabenroute und die Promptquelle lesen. Speichern hält die Änderung im Entwurf. Erst **Übernehmen und Betrieb fortsetzen** aktiviert sie. Anschließend die aktive Route kontrollieren. Ob das Modell damit tatsächlich aufgerufen wurde, zeigt der nächste zugehörige Aufruf. [Konfiguration übernehmen](configuration.md#änderungen-im-laufenden-betrieb-übernehmen)
+**Gilt mein geänderter Prompt schon für den nächsten Auftrag?** Unter **Settings** bei einem ausdrücklich geöffneten Entwurf die Vorschau der betroffenen Aufgabenroute und die Promptquelle lesen. Speichern hält die Änderung im Entwurf. Erst **Übernehmen und Betrieb fortsetzen** aktiviert sie. Anschließend die aktive Route kontrollieren. Ob das Modell damit tatsächlich aufgerufen wurde, zeigt der nächste zugehörige Aufruf. [Konfiguration übernehmen](configuration.md#änderungen-im-laufenden-betrieb-übernehmen)
 
 ## Benutzer und Automation einrichten
 
 1. Bei einer Erstinstallation die [lokale Administratoraufnahme](../getting-started/install.md) abschließen. Für eine bestehende Installation zuerst alle Clients des bisherigen Schlüsselmodus erfassen. Den expliziten Wechsel erst nach Bereitstellung der neuen Zugänge durchführen.
-2. Zum Einrichten genügt das erste Admin-Konto. Weitere Konten erhalten im Entwicklungsstand nach a42 das Profil Operator für Betrieb und Modellrouting oder Admin für vollständige Verwaltung. Spezialrollen bestehender Konten bleiben erhalten.
+2. Bei der Ersteinrichtung legt der Admin unter **Einrichtung → Operator-Konto** ein separates Konto für Betrieb und Modellrouting an. Nach der Anmeldung mit diesem Konto ist **Einrichtung** ausgeblendet. Unter **Settings → Modellzugänge** steht der Hinweis zur Anmeldung als Admin. Spezialrollen bestehender Konten bleiben erhalten.
 3. Für einen automatisierten Client ein ausdrücklich begrenztes Token verwenden. Sitzungs- und Tokenmetadaten im Identity-Bereich kontrollieren. Bei einem Rollenwechsel oder Verlust betroffene Sitzungen und Zugänge widerrufen. Sensible Aktionen benötigen bei lokaler Sitzung eine frische Anmeldung und Schreibanforderungen CSRF-Schutz.
 4. Nach dem Cutover zuerst den Zugriff eines normalen Benutzers und dann die vorgesehene Operatorhandlung prüfen. Bei Verlust des lokalen Adminzugangs den dokumentierten Host-Recoveryweg verwenden. [Identity, Cutover und Recovery](../getting-started/quellen/install.md#44-lokale-dashboard-identitäten-und-cutover)
 
-Unter **Einstellungen** die [Funktionsschalter prüfen](feature-flags.md) und den gespeicherten Wert mit dem Verhalten im Auftrag vergleichen. Für die Labels zuerst die richtige gespeicherte SCM-Verbindung prüfen und als berechtigter Operator im Setup **Labels auf SCM synchronisieren** ausführen. Der Abgleich verändert das Zielrepository. Unter *Dead-Letter-Queue* lassen sich fehlgeschlagene Zustellungen lesen. Erst `samuel dlq replay <id>` veröffentlicht ein ausgewähltes Ereignis erneut. [Einstellungen und tatsächliche Wirkungen](quellen/dashboard.md#feature-flags-labels-und-dlq)
+Unter **Settings** die [Funktionsschalter prüfen](feature-flags.md) und den gespeicherten Wert mit dem Verhalten im Auftrag vergleichen. Für die Labels zuerst die richtige gespeicherte SCM-Verbindung prüfen und als Admin unter **Einrichtung → Repository prüfen** die fehlenden Labels ermitteln, ihre Anlage wählen und speichern. Der Abgleich verändert das Zielrepository. Unter *Dead-Letter-Queue* lassen sich fehlgeschlagene Zustellungen lesen. Erst `samuel dlq replay <id>` veröffentlicht ein ausgewähltes Ereignis erneut. [Einstellungen und tatsächliche Wirkungen](quellen/dashboard.md#feature-flags-labels-und-dlq)
 
 Die [Bedienung von Attribution und Aufbewahrung](privacy.md) führt von den Anzeigen zu den zuständigen Entscheidungen.
 

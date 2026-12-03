@@ -8,9 +8,9 @@ Eine Modellroute legt fest, welcher Anbieter einen Aufruf für eine Aufgabe erh�
 
 ## Aufgabenrouten einrichten
 
-1. Unter **Einstellungen** den Anbieterzugang und die Modell-ID für die gewünschte Aufgabe prüfen. Planung, Umsetzung, Review und Healing können unterschiedliche Modelle verwenden. Für lokale Anbieter muss der Endpunkt aus dem Laufzeitprozess erreichbar sein. Die freie Eingabe einer Modell-ID allein bestätigt ihre Verfügbarkeit noch nicht.
+1. Als Admin den Zugang unter **Einrichtung → 2. Modellanbieter verbinden** prüfen. Die Modellzuordnung je Aufgabe steht unter **Settings → LLM Task Configuration**. Planung, Umsetzung, Review und Healing können unterschiedliche Modelle verwenden. Für lokale Anbieter muss der Endpunkt aus dem Laufzeitprozess erreichbar sein. Die freie Eingabe einer Modell-ID allein bestätigt ihre Verfügbarkeit noch nicht.
 2. Für jede benötigte Aufgabe Primärroute, Ersatzanbieter, Promptquelle und Antwortlimit kontrollieren. Auch die Ersatzroute braucht einen funktionierenden Anbieterzugang. Das auftragsweite Budget berücksichtigt weitere Versuche.
-3. Im laufenden Betrieb die [Konfigurationssitzung](configuration.md) verwenden. Wirksame Werte in der Vorschau vergleichen, Änderungen gemeinsam übernehmen und die benötigten Routen im Self-Check prüfen. Beim nächsten Auftrag unter **LLM & Kosten** die tatsächlich gemeldete Modellbeteiligung vergleichen.
+3. Im Leerlauf die [Aufgabenroute bearbeiten und speichern](configuration.md). **Diagnose → Modellzugänge live prüfen** zeigt für jede Aufgabe das Ergebnis. Beim nächsten Auftrag unter **LLM & Kosten** die tatsächlich gemeldete Modellbeteiligung vergleichen.
 
 ## Providerfehler und Ersatzrouten
 

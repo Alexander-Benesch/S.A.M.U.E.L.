@@ -136,6 +136,8 @@ bleibt die Zeitzone ausdrücklich unbekannt.
 
 ## Alle Dashboardbereiche
 
+Im ausgelieferten Dashboard heißt der Tab für Modellrouten **Settings**. Als Operator wählst du dort unter **LLM Task Configuration** in der Aufgabenzeile **edit**. Die Ersatzanbieter stehen im Abschnitt **LLM Default & Fallback**. Ein Admin richtet die Zugangsdaten unter **Einrichtung** ein. **Diagnose → Projekt erneut prüfen** aktualisiert den Doctor-Bericht. **Modellzugänge live prüfen** sendet die Anbieteranfragen.
+
 Der Versionskopf zeigt beim Laden die installierte Paketversion. Bei lokaler Anmeldung aktualisiert ihn die bestehende Statusabfrage. Fehlt dem Konto das Leserecht, bleibt die Paketversion sichtbar und der Status-Tab erklärt das fehlende Recht. Eine dort nicht gelieferte Buildrevision
 bleibt unbekannt; die Anzeige erfindet keine Revision und erweitert keine
 Diagnoseberechtigung. Der Legacy-Status behält seine getrennte Buildbindung.
@@ -588,7 +590,7 @@ Operatoraufruf. Der erweiterte OCI-Installer koppelt das Protokoll intern an
 Stopp, Start und Readiness. Nach Prozessverlust bleibt der dokumentierte lokale
 Recoveryweg erforderlich; die Anzeige allein ist kein vollendeter Hostwechsel.
 
-**Konfiguration bearbeiten** öffnet den LLM-Bereich nur bei echtem Leerlauf.
+Im Leerlauf öffnet **Settings → LLM Task Configuration → edit** direkt die Aufgabenroute. Die folgenden Schritte für einen ausdrücklich geöffneten Entwurf gelten zum Beispiel bei aktiver Hostwartung im Setup, wenn **Konfiguration bearbeiten** angeboten wird.
 Laufende Issues und Wartezustände für Planfreigabe, MANUAL oder erforderliches
 Review blockieren; eine fertig reviewte PR braucht nicht erst gemergt zu werden.
 Watch/Night/Self können eingeschaltet bleiben. Während der Bearbeitung beginnt

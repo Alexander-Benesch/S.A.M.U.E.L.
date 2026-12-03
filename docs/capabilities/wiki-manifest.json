@@ -566,7 +566,7 @@
           "selector": {
             "heading": "Aktuelles Alpha-Release"
           },
-          "source_digest": "sha256:ab2e024ecfe0c2c4becefd44298413ee48855060ca2c7ec640e2622d94b0348a"
+          "source_digest": "sha256:0259106abe7c9f666177b624783a8fd07eca2634db837767bd6ee73c03ce9663"
         },
         {
           "id": "wiki.operations.beta-lifecycle-scope",
@@ -696,7 +696,7 @@
           "selector": {
             "heading": "Dashboard: Funktionen, Einstellungen und Datenquellen"
           },
-          "source_digest": "sha256:2e18b12446076c6e394700e263fd04d2d43e7b6a97cc1ab539ab440e684dc7e3"
+          "source_digest": "sha256:03a68ca86df31d857f01db76dc9cedee017313e27ac84933ad968458b6b8028e"
         },
         {
           "id": "wiki.operations.workflow-recovery",
