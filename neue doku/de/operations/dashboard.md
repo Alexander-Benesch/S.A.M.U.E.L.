@@ -13,6 +13,8 @@ Beim Anlegen eines Kontos wählst du **Admin** oder **Operator**. Der Admin verw
 
 Für einzelne Modellrouten verwendest du **Settings → LLM Task Configuration → edit**. Für einen ausdrücklich geöffneten Konfigurationsentwurf zeigt **Settings → Operator-Konfiguration** den Bearbeitungsstand. Eine notwendige Passwortbestätigung erscheint bei der Aktion. Übernehmen oder Verwerfen beendet die Bearbeitung; ein Kontowechsel ändert den Betriebsmodus nicht. Bei aktiver Arbeit greift weiterhin die bestehende Leerlaufprüfung.
 
+In v2.0.0a49 kann nach dem Neuladen von **Diagnose** der Knopf **Abmelden** fehlen, obwohl die Sitzung noch gültig ist. Öffne **Settings**. Sobald die Sitzungsdaten geladen sind, ist **Abmelden** wieder erreichbar. Wähle anschließend das gewünschte Konto für die nächste Anmeldung.
+
 ## Die passende Ansicht öffnen
 
 Für einen konkreten Auftrag beginnt die Suche bei **Workflow**, mit der Issue-Nummer und dem betreffenden Versuch. Von dort ergibt sich die nächste Ansicht. Ist eine Freigabe fraglich, hilft der Vergleich mit dem Ereignis im Issue. Geht es um einen Modellaufruf, liefert **LLM & Kosten** die erfassten Verbrauchsdaten. Bei einem Problem mit der ganzen Installation sind **Status** und **Self-Check** der bessere Einstieg.

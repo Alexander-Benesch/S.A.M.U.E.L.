@@ -41,6 +41,10 @@ Die wirksame Aufgabenroute einschließlich Zeitfenster mit dem fehlgeschlagenen 
 
 **Erfolgskontrolle.** Die Routenprobe gelingt. Beim nächsten zulässigen Aufruf Modellkennung, Antwort und Verbrauch für die Aufgabe kontrollieren.
 
+### Nach dem Neuladen fehlt Abmelden
+
+In v2.0.0a49 kann nach dem Neuladen von **Diagnose** der Knopf **Abmelden** fehlen, obwohl die Sitzung noch gültig ist. Öffne **Settings**. Sobald die Sitzungsdaten geladen sind, ist **Abmelden** wieder erreichbar. Wähle anschließend das gewünschte Konto für die nächste Anmeldung.
+
 ### Branchschutz und externer CI-Runner
 
 Bei **Branch-Protection (Release)** mit HTTP 403 als Dashboard-Admin **Diagnose → Branchschutz prüfen** öffnen. Kontrolliere Server und Repository im Dialog. Gib einen temporären SCM-Zugang ein, der die Schutzregel dieses Repositorys lesen darf, und wähle **Jetzt prüfen**. Bei einer gültigen Regel verschwindet der Fehler. Die nächste normale Projektprüfung verwendet wieder den Runtime-Bot. Fehlt ihm das Leserecht, nennt der Hinweis für eine Stunde den letzten bestandenen separaten Check. Eine tatsächlich fehlende Schutzregel muss ein Berechtigter im SCM einrichten und danach erneut prüfen.
