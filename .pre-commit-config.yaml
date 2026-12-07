@@ -1,0 +1,48 @@
+default_stages: [pre-commit]
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff lint
+        entry: ruff check --fix
+        language: system
+        types: [python]
+        pass_filenames: true
+
+      - id: ruff-format
+        name: ruff format
+        entry: ruff format
+        language: system
+        types: [python]
+        pass_filenames: true
+
+      - id: architecture-tests
+        name: architecture validation
+        entry: python -m pytest tests/test_architecture_v2.py -q --no-header
+        language: system
+        pass_filenames: false
+        always_run: true
+
+      - id: reviewed-source-bindings
+        name: reviewed source and documentation bindings
+        entry: python tools/control_matrix.py check
+        language: system
+        pass_filenames: false
+        always_run: true
+        stages: [pre-push]
+
+      - id: wiki-bindings
+        name: wiki source bindings
+        entry: python tools/wiki.py check
+        language: system
+        pass_filenames: false
+        always_run: true
+        stages: [pre-push]
+
+      - id: operator-and-documentation-regressions
+        name: operator and documentation regressions
+        entry: python -m pytest -q -x -m ci_preflight
+        language: system
+        pass_filenames: false
+        always_run: true
+        stages: [pre-push]
