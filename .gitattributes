@@ -1,0 +1,6 @@
+# Keep the private contributor workflow out of source archives.
+/CONTRIBUTING.md export-ignore
+/.codex/config.toml export-ignore
+/tools/issue_context.py export-ignore
+/tests/test_issue_context.py export-ignore
+/ERFAHRUNGEN.md export-ignore
